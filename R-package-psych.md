@@ -1,6 +1,5 @@
 The `psych` package is highly recommended for almost every purpose one can imagine in individual differences research. It comes with a lot of very useful functions, a few of which will be highlighted here.
 
-```
 # describeBy
 
 Consider you have some data.frame with the continuous variable *X* and the dichotomous variable *group*. You want to have descriptives for *X* grouped by *group*. Here is the R code for achieving this:
