@@ -28,7 +28,7 @@ fit <- sem(model, data)
 summary(fit, standardized = TRUE, fit.measures = TRUE)
 ```
 
-This gives you a number of measures of model fit such the $\chi^2$ statistic, CFI, RMSEA or SRMR (which we typically use for evaluating model fit) and an overview of the estimates for the model parameters. You save the parameter estimates via 
+This gives you a number of measures of model fit such the $\chi$^2 statistic, CFI, RMSEA or SRMR (which we typically use for evaluating model fit) and an overview of the estimates for the model parameters. You save the parameter estimates via 
 
 ```
 fitParameterEstimates <- parameterEstimates(fit, standardized = TRUE)
