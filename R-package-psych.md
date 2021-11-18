@@ -102,7 +102,9 @@ In this case, parallel analysis suggests exactly one component or factor should 
 ?psych
 ```
 
-or go to the 
+or read the `psych` user manual.
+
+- https://personality-project.org/r/psych/psych-manual.pdf 
 
 
 
