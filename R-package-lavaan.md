@@ -1,6 +1,12 @@
 R package lavaan
 
-Whether you want to do path analysis or structural equation modeling or want to model latent change scores or growth curves: The `lavaan` package is the tool for these purposes. Its use is quite straightforward: Consider you want to fit the model depicted in Figure 1. You define and fit the model like this:
+Whether you want to do path analysis or structural equation modeling or want to model latent change scores or growth curves: The `lavaan` package is the tool for these purposes. Its use is quite straightforward: Consider you want to fit the model depicted in Figure 1. 
+
+![](https://github.com/alex-strobel/DPP-LabManual/blob/main/Images/Wiki/model.jpg)
+
+**Figure 1.** Example of a model to fit
+
+You define and fit the model like this:
 
 ```
 library(lavaan)
