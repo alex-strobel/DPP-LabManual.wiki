@@ -14,7 +14,7 @@ df <- data.frame(X = rnorm(100), group = rep(0:1,50))
 # load psych package
 library(psych)
 
-describeBy(df$X, group = df$group, mat = TRUE)
+round(describeBy(df$X, group = df$group, mat = TRUE), 2)
 ```
 
 This will give you the following output:
