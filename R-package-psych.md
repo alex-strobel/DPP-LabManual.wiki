@@ -85,7 +85,7 @@ fa.df <- fa(df)
 fa.df
 ```
 
-Instead of `miners` you could have also told the fa() function that you want to use *principal axis analysis* via the argument fm = "pa". Anyway, you will notice some differences in the results of `pca.df` and `fa.df`, but for now, we will not elaborate on this issue.
+Instead of `minres` you could have also told the fa() function that you want to use *principal axis analysis* via the argument fm = "pa". Anyway, you will notice some differences in the results of `pca.df` and `fa.df`, but for now, we will not elaborate on this issue.
 
 ## fa.parallel()
 
