@@ -28,13 +28,13 @@ fit <- sem(model, data)
 summary(fit, standardized = TRUE, fit.measures = TRUE)
 ```
 
-This gives you a number of measures of model fit such the $\chi$^2 statistic, CFI, RMSEA or SRMR (which we typically use for evaluating model fit) and an overview of the estimates for the model parameters. You save the parameter estimates via 
+This gives you a number of measures of model fit (including those we typically use for evaluating fit, i.e., the chi-square statistic, CFI, RMSEA or SRMR) and an overview of the estimates for the model parameters. You save the parameter estimates via 
 
 ```
 fitParameterEstimates <- parameterEstimates(fit, standardized = TRUE)
 ```
 
-and also the factor scores of the latent variables via
+and can also save the factor scores of the latent variables via
 
 ```
 fitFactorScores <- lavPredict(fit)
