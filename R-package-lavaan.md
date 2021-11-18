@@ -1,6 +1,6 @@
 R package lavaan
 
-Whether you want to do path analysis or structural equation modeling or want to model latent change scores or growth curves: The `lavaan` package is the tool for these purposes. Its use is quite straightforward: Consider you want to fit the model depicted in Figure 1. 
+Whether you want to do path analysis or structural equation modeling or want to model latent change scores or growth curves: The `lavaan` package is *the* tool for these purposes. Its use is quite straightforward: Consider you want to fit the model depicted in Figure 1. 
 
 ![](https://github.com/alex-strobel/DPP-LabManual/blob/main/Images/Wiki/model.jpg)
 
@@ -28,7 +28,7 @@ fit <- sem(model, data)
 summary(fit, standardized = TRUE, fit.measures = TRUE)
 ```
 
-This gives you a number of measures of model fit such the \chi^2 statistic, CFI, RMSEA or SRMR (which we typically use for evaluating model fit) and an overview of the estimates for the model parameters. You save the parameter estimates via 
+This gives you a number of measures of model fit such the $\chi^2$ statistic, CFI, RMSEA or SRMR (which we typically use for evaluating model fit) and an overview of the estimates for the model parameters. You save the parameter estimates via 
 
 ```
 fitParameterEstimates <- parameterEstimates(fit, standardized = TRUE)
