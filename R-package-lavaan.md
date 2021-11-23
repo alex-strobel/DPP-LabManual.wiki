@@ -9,8 +9,11 @@ Whether you want to do path analysis or structural equation modeling or want to 
 You define and fit the model like this:
 
 ```
+# install and source lavaan
+install.packages("lavaan")
 library(lavaan)
 
+# define model
 model <- '
 # estimate latent from manifest variables
 X ~= x1 + x2 + x3
@@ -23,20 +26,24 @@ Y ~ X
 x1 ~~ x2
 '
 
+# fit model
 fit <- sem(model, data)
 
+# get summary of model and model fit
 summary(fit, standardized = TRUE, fit.measures = TRUE)
 ```
 
 This gives you a number of measures of model fit (including those we typically use for evaluating fit, i.e., the chi-square statistic, CFI, RMSEA or SRMR) and an overview of the estimates for the model parameters. You save the parameter estimates via 
 
 ```
+# retrieve parameter estimates
 fitParameterEstimates <- parameterEstimates(fit, standardized = TRUE)
 ```
 
 and can also save the factor scores of the latent variables via
 
 ```
+# extract factor scores
 fitFactorScores <- lavPredict(fit)
 ```
 
