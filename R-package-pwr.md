@@ -3,11 +3,11 @@ The `pwr` package lets you do power analysis for most of the analyses we usually
 Example:
 
 ```
-# install and source package ----
+# install and source pwr
 install.packages("pwr") 
 library(pwr)
 
-# example for correlations ----
+# example for correlations
 
 # required sample size
 sampleSize <- pwr.r.test(r = .30, power = .95)
