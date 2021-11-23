@@ -9,6 +9,10 @@ The `psych` package is highly recommended for almost every purpose one can imagi
 Consider you have some data.frame with the continuous variable *X* and the dichotomous variable *group*. You want to have descriptives for *X* grouped by *group*. Here is the R code for achieving this via the R console:
 
 ```
+# install and source psych
+install.packages("psych")
+library(psych)
+
 # set seed for reproducible results
 set.seed(242)
 
