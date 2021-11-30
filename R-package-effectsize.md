@@ -22,8 +22,10 @@ d <- t_to_d(t = tt$statistic, df_error = tt$parameter)
 d_to_r(d = d$d)
 ```
 
-Checkout all of the options `effectsize` offers:
+Check out the options `effectsize` offers:
 
 ```
 ?effectsize
 ```
+
+An ideal complement to èffectsize` is the R package [`pwr`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr). 
