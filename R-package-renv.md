@@ -1,6 +1,6 @@
 Reproducibility of research results is often hindered by the problem that even if other researchers use your data and code when trying to reproduce your results, they not only use different machines and operating systems, but also different R packages to perform some statistical procedure. 
 This may result in different outcomes. 
-Not so much with regard to the statistical inference itself, i.e., does a hypothesis have to be rejected, but with regard to the exact numbers, i.e., *p* < .011 vs. *p* < .013 or *BF10* = 3.56 vs. *BF10* = 3.59.
+Not so much with regard to the statistical inference itself, i.e., does a hypothesis have to be rejected, but with regard to the exact numbers, e.g., *p* < .011 vs. *p* < .013 or *BF10* = 3.56 vs. *BF10* = 3.59.
 This is because R packages evolve and may introduce refined algorithms for their computations in newer versions or introduce new defaults, whatever.
 
 Here, the package `renv` (short for **r**eproducible **env**ironment) comes into play: 
