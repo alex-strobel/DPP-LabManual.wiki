@@ -11,3 +11,7 @@ This option may even pay in a given workgroup where certain members tend to upda
 Learn more about the `renv` package here:
 
 - [`renv` Reference](https://rstudio.github.io/renv/index.html)
+
+Learn how to use GitHub and the `renv` package for version control and collaboration here:
+
+- [GitHub and `renv`](https://github.com/alex-strobel/DPP-LabManual/blob/main/Routines/GitHub-and-renv-short.md)
