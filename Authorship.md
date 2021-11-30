@@ -62,6 +62,6 @@ and gave final approval to the submission of a manuscript and bear joint respons
 
 **So these are the rules at AG.DPP.** 
 
-Still, it will always be a matter of debate what exactly a *substantial* contribution was. Does having had some coarse research idea and then leaving the work to others count as substantial? Is collecting data as a student research assistant without really being involved in the research project substantial? Does a revision of a manuscript justify authorship? I guess, it will depend. In any case, already early in any research project conducted at AG.DPP, all who are or get to be involved should be asked if they want to be authors of an eventually resulting publication. Yet, if they do, they should do their best to make their contribution *substantial*.
+Still, it will always be a matter of debate what exactly a *substantial* contribution was. Does having had some coarse research idea and then leaving the work to others count as substantial? Is collecting data as a student research assistant without really being involved in the research project substantial? Does a mere revision of a manuscript justify authorship? I guess, it always will depend. In any case, already early in any research project conducted at AG.DPP, all who are or get to be involved should be asked if they want to be authors of an eventually resulting publication. And if they do, they should do their best to make their contribution *substantial*.
 
 <!-- add case examples -->
