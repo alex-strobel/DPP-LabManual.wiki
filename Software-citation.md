@@ -44,6 +44,8 @@ The respective references would look like this:
 - Rosseel, Y. (2012). lavaan: An R package for structural equation modeling. _Journal of Statistical Software, 48_(2), 1–36. Retrieved from http://www.jstatsoft.org/v48/i02/
 - RStudio Team. (2016). _RStudio: Integrated development environment for R._ Boston, MA: RStudio, Inc. Retrieved from http://www.rstudio.com/
 
+## Citing other software
+
 For other, especially commercial software bundles, you cite the software including its version as well as the company including its location. Here a few examples of commercial software commonly used in our lab:
 
 <!-- 
