@@ -1,10 +1,10 @@
 # Introduction
 
-When it comes to writing a scientific article, there is always the issue of authorship credit. Who contributed what to a research project and does this contribution justify authorship? There seems to be a general agreement across scientific institution that authorship should be based on 
+When it comes to writing a scientific article, there is always the issue of authorship credit. Who contributed what to a research project and does this contribution justify authorship? There seems to be a general agreement across scientific institutions that authorship should be based on 
 
-1. substantial contributions to a research project, 
-2. critical revision of a research article, and 
-3. final approval of the article version to be published. 
+1. substantial contributions to a research project 
+2. critical revision of a research article 
+3. final approval of the article version to be published 
 
 Sometimes, there is a fourth requirement that all authors should take responsibility for all parts of the manuscript. Also, some institutions state that requirements 1 *and* 2 *and* 3 (and possibly 4) are to be met to justify authorship, others use an *or* conjunction. We could go at great lengths here on the (not so) different authorship requirements of institutions like the International Committee of Medical Journal Editors, the American Psychological Association or the Deutsche Gesellschaft für Psychologie etc.. Yet working at the Technische Universität Dresden, their regulations apply to us and are given below. 
 
