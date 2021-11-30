@@ -19,10 +19,10 @@ Addressing the [Guidelines for Safeguarding Good Research Practice](https://zeno
 + der Erarbeitung, Erhebung, Beschaffung, Bereitstellung der Daten, der Software, der Quellen oder
 + der Analyse/Auswertung oder Interpretation der Daten, Quellen und an den aus diesen folgenden Schlussfolgerungen oder
 + an der Entwicklung wissenschaftlicher Ergebnisse oder
-+ am Verfassen des Manuskripts<br>
++ am Verfassen des Manuskripts<br><br>
 mitgewirkt hat.
 
-5. Eine Ehrenautorschaft, bei der gerade kein solcher Beitrag geleistet wurde, ist nicht zulässig. Eine Leitungs- oder Vorgesetztenfunktion begründet für sich allein keine Autorschaft.** 
+5. Eine Ehrenautorschaft, bei der gerade kein solcher Beitrag geleistet wurde, ist nicht zulässig. Eine Leitungs- oder Vorgesetztenfunktion begründet für sich allein keine Autorschaft.
 
 6. Reicht ein Beitrag nicht aus, um eine Autorschaft zu rechtfertigen, kann diese Unterstützung in Fußnoten, im Vorwort oder in der Danksagung angemessen anerkannt werden. 
 
