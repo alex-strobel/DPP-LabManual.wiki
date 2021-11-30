@@ -14,7 +14,7 @@ citation()
 rstudioapi::versionInfo()$citation
 ```
 
-The nice thing here is that this will also return the respective BibTeX entry for use in our [R Markdown](https://github.com/alex-strobel/DPP-LabManual/wiki/R-Markdown) or LaTeX documents. Yet, this does not give us the respective version numbers. We can retrieve them via:
+The nice thing here is that this will also return the respective BibTeX entry for use in our [R Markdown](https://github.com/alex-strobel/DPP-LabManual/wiki/R-Markdown) or [LaTeX](https://github.com/alex-strobel/DPP-LabManual/wiki/LaTeX) documents. Yet, this does not give us the respective version numbers. We can retrieve them via:
 
 ```
 # R
@@ -32,17 +32,14 @@ packageVersion("lavaan")
 
 Yet, if we use a large number of R packages, citing them all might blow our Methods section and perhaps our word limit. In this case, we can first try to limit the packages we use and/or report only the really essential ones in the text and list the remaining packages (that we may have used only for one special procedure) in the supplement. For most if not all research reports, we will have a supplement anyway. As an example, here's a sentence from a manuscript I wrote in 2019:
   
-"We used _RStudio_ (version 1.1.463; RStudio Team, 2016) with _R_ (version 3.5.2; R Core
-Team, 2018) for statistical analyses, with the main analyses carried out using the packages _psych_
-(version 1.8.12; Revelle, 2018) and _lavaan_ (version 0.6.5; Rosseel, 2012), see Supplementary
-Methods for all packages employed." 
+"We used *RStudio* (version 1.1.463; RStudio Team, 2016) with *R* (version 3.5.2; R Core Team, 2018) for statistical analyses, with the main analyses carried out using the packages *psych* (version 1.8.12; Revelle, 2018) and *lavaan* (version 0.6.5; Rosseel, 2012), see Supplementary Methods for all packages employed." 
 
 The respective references would look like this:
 
-- R Core Team. (2018). _R: A language and environment for statistical computing._ Vienna, Austria: R Foundation for Statistical Computing. Retrieved from https://www.R-project.org/
-- Revelle, W. (2018). _Psych: Procedures for psychological, psychometric, and personality research._ Evanston, Illinois: Northwestern University. Retrieved from https://CRAN.R-project.org/package=psych
-- Rosseel, Y. (2012). lavaan: An R package for structural equation modeling. _Journal of Statistical Software, 48_(2), 1–36. Retrieved from http://www.jstatsoft.org/v48/i02/
-- RStudio Team. (2016). _RStudio: Integrated development environment for R._ Boston, MA: RStudio, Inc. Retrieved from http://www.rstudio.com/
+- R Core Team. (2018). *R: A language and environment for statistical computing.* Vienna, Austria: R Foundation for Statistical Computing. Retrieved from https://www.R-project.org/
+- Revelle, W. (2018). *Psych: Procedures for psychological, psychometric, and personality research.* Evanston, Illinois: Northwestern University. Retrieved from https://CRAN.R-project.org/package=psych
+- Rosseel, Y. (2012). lavaan: An R package for structural equation modeling. *Journal of Statistical Software, 48*(2), 1–36. Retrieved from http://www.jstatsoft.org/v48/i02/
+- RStudio Team. (2016). *RStudio: Integrated development environment for R.* Boston, MA: RStudio, Inc. Retrieved from http://www.rstudio.com/
 
 # Citing other software
 
