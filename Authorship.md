@@ -4,26 +4,43 @@ When it comes to writing a scientific article, there is always the issue of auth
 2. critical revision of a research article, and 
 3. final approval of the article version to be published. 
 
-Sometimes, there is a fourth requirement that all authors should take responsibility for all parts of the manuscript. Yet, when it comes  to the question on whether requirements 1 AND 2 AND 3 (and possibly 4) are to be met to justify authorship or whether an OR would be more appropriate, there is some dispute across institutions (and also individuals). So let us first take a look on the authorship definitions of different institutions, before we come to the consensus of the DPP group what defines authorship.  
+Sometimes, there is a fourth requirement that all authors should take responsibility for all parts of the manuscript. Also, some institutions state that requirements 1 *and* 2 *and* 3 (and possibly 4) are to be met to justify authorship, others use an *or* conjunction. We could go at great lengths here on the (not so) different authorship requirements of institutions like the International Committee of Medical Journal Editors, the American Psychological Association or the Deutsche Gesellschaft für Psychologie etc.. Yet working at the Technische Universität Dresden, their regulations apply to us and are given below. 
 
-## International Committee of Medical Journal Editors
+Addressing the [Guidelines for Safeguarding Good Research Practice](https://zenodo.org/record/3923602#.YaY7qS9XZqs) of the Deutsche Forschungsgemeinschaft (DFG), TU Dresden devised new "Statutes for ensuring good scientific practice, for the prevention of scientific misconduct and for dealing with violations". As regards authorship, §8 Scientific publications sets the following rules (here provided in German):
 
-As far as I know, the authorship definition by the International Committee of Medical Journal Editors was the first one of that kind I noticed during my time as a PhD student. It is included in their [Uniform requirements for manuscripts submitted to biomedical journals](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3142758/pdf/JPP-1-42.pdf) and states on p. 44:
+(1) Grundsätzlich bringen Wissenschaftlerinnen und Wissenschaftler der TU Dresden ihre Forschungsergebnisse in den wissenschaftlichen Diskurs ein. Im Einzelfall kann es jedoch Gründe geben, Ergebnisse nicht öffentlich zugänglich zu machen; diese Entscheidung darf nicht von Dritten abhängen. Wissenschaftlerinnen und Wissenschaftler entscheiden in eigener Verantwortung – unter Berücksichtigung der Gepflogenheiten des betroffenen Fachgebiets –, ob, wie und wo sie ihre Ergebnisse öffentlich zugänglich machen. Unangemessen kleinteilige Publikationen werden dabei vermieden.
+
+(2) Autorinnen und Autoren wählen das Publikationsorgan unter Berücksichtigung seiner Qualität und Sichtbarkeit im jeweiligen Diskursfeld sorgfältig aus. Wissenschaftlerinnen und Wissenschaftler, die die Funktion von Herausgeberinnen und Herausgebern übernehmen, prüfen sorgfältig, für welche Publikationsorgane sie diese Aufgabe übernehmen. Neben Publikationen in Büchern und Fachzeitschriften kommen insbesondere auch Fachrepositorien, Daten- und Softwarerepositorien sowie Blogs in Betracht. Ein neues oder unbekanntes Publikationsorgan wird auf seine Seriosität hin geprüft. Ein wesentliches Kriterium bei der Auswahl-entscheidung besteht darin, ob das Publikationsorgan eigene Richtlinien zur guten wissenschaftlichen Praxis etabliert hat. Die wissenschaftliche Qualität eines Beitrags hängt nicht von dem Publikationsorgan ab, in dem er öffentlich zugänglich gemacht wird.
+**
+(3) Autor bzw. Autorin ist, wer einen genuinen, nachvollziehbaren Beitrag zu dem Inhalt einer wissenschaftlichen Text-, Daten- oder Softwarepublikation geleistet und der Veröffentlichung zugestimmt hat.
+
+(4) Wann ein Beitrag genuin und nachvollziehbar ist, ist in jedem Einzelfall gesondert zu prüfen und hängt von dem betroffenen Fachgebiet ab. Ein entsprechender Beitrag liegt insbesondere vor, wenn ein Wissenschaftler bzw. eine Wissenschaftlerin in wissenschaftserheblicher Weise an
+1. der Entwicklung und Konzeption des Forschungsvorhabens oder
+2. der Erarbeitung, Erhebung, Beschaffung, Bereitstellung der Daten, der Software, der Quel-len oder
+3. der Analyse/Auswertung oder Interpretation der Daten, Quellen und an den aus diesen folgenden Schlussfolgerungen oder
+4. an der Entwicklung wissenschaftlicher Ergebnisse oder
+5. am Verfassen des Manuskripts 
+mitgewirkt hat.
+
+(5) Eine Ehrenautorschaft, bei der gerade kein solcher Beitrag geleistet wurde, ist nicht zulässig. Eine Leitungs- oder Vorgesetztenfunktion begründet für sich allein keine Autorschaft. 
+
+(6) Reicht ein Beitrag nicht aus, um eine Autorschaft zu rechtfertigen, kann diese Unterstützung in Fußnoten, im Vorwort oder in der Danksagung angemessen anerkannt werden. 
+
+(7) Die an der Publikation beteiligten Wissenschaftler und Wissenschaftlerinnen verständigen sich, wer Autor bzw. Autorin der Forschungsergebnisse werden soll oder gemäß Absatz 1 ist. Die Verständigung über die Reihenfolge der Aufzählung der Autoren und Autorinnen erfolgt rechtzeitig, in der Regel spätestens dann, wenn das Manuskript formuliert wird, anhand nachvollziehbarer Kriterien unter Berücksichtigung der Konventionen jedes Fachgebiets.
+
+(8) Alle Autorinnen und Autoren stimmen der finalen Fassung des Manuskriptes für die Publikation zu. Sie tragen für die Publikation die gemeinsame Verantwortung, Ausnahmen sind explizit auszuweisen. Die Autorinnen und Autoren achten darauf und wirken bestmöglich da-rauf hin, dass ihre Forschungsbeiträge von den Verlagen beziehungsweise den Infrastruk-turanbietern so gekennzeichnet werden, dass sie von Nutzerinnen und Nutzern korrekt zitiert werden können.
+**
+(9) Es verstößt gegen die Regeln guter wissenschaftlicher Praxis, die Mitarbeit an einer Publikation ohne hinreichenden Grund zu beenden oder die Publikation der Ergebnisse als Mitautor bzw. Mitautorin, auf dessen bzw. deren Zustimmung die Veröffentlichung angewiesen ist, ohne wichtigen Grund zu verhindern. Publikationsverweigerungen müssen mit schriftlich niedergelegter, nachprüfbarer Kritik an Daten, Methoden oder Ergebnissen gerechtfertigt werden.
+
+(10) Veröffentlichungen, die als Berichte über neue wissenschaftliche Ergebnisse intendiert sind, müssen die Methoden und die Ergebnisse nachvollziehbar – ggf. unter Verweis auf weiterführende Literatur – beschreiben. 
+
+(11) In wissenschaftlichen Veröffentlichungen müssen wesentliche Befunde, die die Ergebnisse und Hypothesen stützen, aber auch solche, die ihnen widersprechen, mitgeteilt werden. Eigene und fremde Vorarbeiten und relevante Publikationen anderer Autoren und Autorinnen, auf denen die Arbeit unmittelbar aufbaut, müssen möglichst vollständig und korrekt benannt werden.
  
-"Authorship credit should be based on 1) substantial contributions to conception and design, acquisition of data, or analysis and interpretation of data; 2) drafting the article or revising it critically for important intellectual content; and 3) final approval of the version to be published. Authors should meet conditions 1, 2, and 3."
+(12) Eigene, zuvor bereits öffentlich zugänglich gemachte Ergebnisse sind zu zitieren, sofern nach dem disziplinspezifischen Selbstverständnis nicht ausnahmsweise darauf verzichtet werden darf. Die Wiederholung der Inhalte eigener vorheriger Publikationen wird dabei auf den für das Verständnis des Zusammenhanges erforderlichen Umfang beschränkt.
 
-What at first glance sound quite compelling may be a matter of dispute when taking a closer look: First, an author needs to have made a substantial contribution to a research project, either by conceiving it, conducting it, or analysing it. Yet, what *substantial* means may be in need of discussion for every single research project. Second, is it sufficient if I have conceived a project in broad outline, leaving all the rest to some PhD student who eventually comes up with a manuscript where I can only make some minor edits and add one or two comments? Is this meant by "revising it critically for important intellectual content"? I guess not, but exactly what or how much I need to contribute to the manuscript to render it an important intellectual content? The least debatable issue is the third one, which in my view has been put on the list because there have been cases where someone put some big name (who did not know about the manuscript or wasn't even a member of the research group) on a paper hoping that this would increase the chances of the work being accepted by a journal.     
+(13) Soll die Veröffentlichung personenbeziehbare Daten enthalten – Einzelangaben über persönliche oder sachliche Verhältnisse einer bestimmten oder bestimmbaren natürlichen Person – so ist dies nur zulässig, wenn die hiervon Betroffenen eingewilligt haben oder dies für die Darstellung von Forschungsergebnissen über Ereignisse der Zeitgeschichte unerläss-lich ist und überwiegende schutzwürdige Interessen der Betroffenen nicht entgegenstehen.
 
-Another issue is the AND conjunction in these authorship requirements. For me, this always seemed reasonable: It does not do to have had the idea for a research project, one should also be involved in writing or revising the manuscript and of course should give final approval. Yet, I recently ran into some dispute with younger researchers who just had issued a [report](https://psyfako.org/wp-content/uploads/Ergebnisbericht_Umfrage_KoautorInnenschaft.pdf) stating that apparently it is quite common that graduate students or research assistants often are excluded from authorship although they substantially contributed to a paper, e.g., by collecting all the data. Yet, because they were not involved in writing a manuscript based on that data (for whatever reason) and because of the *AND* conjunction of the above definition, the other authors thought that the students' contribution was not fulfilling all of the above criteria and therefore authorship was not justified (so at least my understanding of the reasons for excluding students from authorship). Another result or that report was that far too few students and researchers knew the authorship regulations of their discipline. When  when I posted the above requirements and insisted of the AND conjunction (with my intention being that the *senior* researchers should always ask themselves whether they really fulfil all of the above criteria), I received several interesting replies including that I referred to the authorship requirements of "some random journal agglomerate" and that "authorship criteria should generally be less stringent".
-
-The first of the above replies prompted me to look up what other institutions said about authorship. These definitions will be listed below before I come to the interesting suggestion attached to the second reply. Finally, the consensus of our group on what defines authorship will be provided.
-
-## American Psychological Association (APA)
-
-## Deutsche Gesellschaft für Psychologie (DGPs)           
-
-## Deutsche Forschungsgemeinschaft (DFG)
-
+In their 
 ## The CRediT approach
 
 ## The AG.DPP consensus
