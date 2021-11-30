@@ -1,4 +1,10 @@
-The `pwr` package lets you do power analysis for most of the analyses we usually run. Providing its functions with an effect size and power returns the sample size needed to detect such an effect with the the desired power. Providing sample size and power returns the mimimum effect size one can detect in this sample with the desired power. Providing sample size and effect size returns the power one has in this sample to detect the specified effect. Alpha level is .05 per default, but can be adjusted as well. 
+The `pwr` package lets you do power analysis for most of the analyses we usually run: 
+
+- Providing its functions with an effect size and power returns the sample size needed to detect such an effect with the the desired power.
+- Providing sample size and power returns the mimimum effect size one can detect in this sample with the desired power. 
+- Providing sample size and effect size returns the power one has in this sample to detect the specified effect. 
+
+Alpha level is .05 per default, but can be adjusted as well. 
 
 Example:
 
@@ -31,4 +37,4 @@ For all functions of the `pwr` package, type this on the command line:
 ?pwr
 ```
 
-An ideal complement to the `pwr` package is `effectsize`. 
+An ideal complement to the `pwr` package is the [R package `effectsize`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-effectsize). 
