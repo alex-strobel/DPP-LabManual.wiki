@@ -1,9 +1,10 @@
 We always cite the software we use for data analysis for at least two reasons:
 
-- **Reproducibility.** When others want to reproduce your analyses, they need to know which software and software version you used for data analysis. If using R, this includes also the R packages you employed including their version. 
+- **Reproducibility.** When others want to reproduce our analyses, they need to know which software and software version we used for data analysis. If using R, this includes also the R packages you employed including their version. This may not always ensure reproducibility (see [R package `renv` and ](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-renv)), but at least gives a hint on why someone failed to reproduce our results.
 - **Giving credit.** Software developers invest a lot of time in the development and maintenance of their software. Especially when using open software such as R and certain R packages, it is just matter of respect for the authors an R package to cite them.
     
-
+The former point 
+ 
 An example from a manuscript I wrote in 2019:
   
 "We used _RStudio_ (version 1.1.463; RStudio Team, 2016) with _R_ (version 3.5.2; R Core
