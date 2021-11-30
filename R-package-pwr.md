@@ -25,7 +25,7 @@ achievedPower <- pwr.r.test(n = 128, r = .30, sig.level = .01)
 plot(achievedPower)
 ```
 
-For all functions of the `pwr` package, type
+For all functions of the `pwr` package, type this on the command line:
 
 ```
 ?pwr
