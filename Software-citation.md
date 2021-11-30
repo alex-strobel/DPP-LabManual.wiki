@@ -3,7 +3,7 @@ We always cite the software we use for data analysis for at least two reasons:
 - **Reproducibility.** When others want to reproduce our analyses, they need to know which software and software version we used for data analysis. If using R, this includes also the R packages you employed including their version. This may not always ensure reproducibility (but see [R package `renv`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-renv)), but at least gives a hint on why someone failed to reproduce our results.
 - **Giving credit.** Software developers invest a lot of time in the development and maintenance of their software. Especially when using open software such as [R and RStudio](https://github.com/alex-strobel/DPP-LabManual/wiki/R-and-RStudio) or certain [R packages](https://github.com/alex-strobel/DPP-LabManual/wiki/Recommended-R-packages), it is just matter of respect for the authors an R package to cite them.
 
-## Citing R, RStudio and R packages
+# Citing R, RStudio and R packages
 
 To get the appropriate citation for R and RStudio, we type on the command line:
 
@@ -44,7 +44,7 @@ The respective references would look like this:
 - Rosseel, Y. (2012). lavaan: An R package for structural equation modeling. _Journal of Statistical Software, 48_(2), 1–36. Retrieved from http://www.jstatsoft.org/v48/i02/
 - RStudio Team. (2016). _RStudio: Integrated development environment for R._ Boston, MA: RStudio, Inc. Retrieved from http://www.rstudio.com/
 
-## Citing other software
+# Citing other software
 
 For other, especially commercial software bundles, you cite the software including its version as well as the company including its location. Here a few examples of commercial software commonly used in our lab:
 
