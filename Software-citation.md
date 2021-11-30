@@ -30,7 +30,7 @@ citation("lavaan")
 packageVersion("lavaan")
 ```
 
-Yet, if we use a large number of R packages, citing them all might blow our Methods section and perhaps your word limit. In this case, we can first try to limit the packages we use and/or report only the really essential ones in the text and list the remaining packages (that we may have used only for one special procedure) in the supplement. For most if not all research reports, we will have a supplement anyway. As an example, here's a sentence from a manuscript I wrote in 2019:
+Yet, if we use a large number of R packages, citing them all might blow our Methods section and perhaps our word limit. In this case, we can first try to limit the packages we use and/or report only the really essential ones in the text and list the remaining packages (that we may have used only for one special procedure) in the supplement. For most if not all research reports, we will have a supplement anyway. As an example, here's a sentence from a manuscript I wrote in 2019:
   
 "We used _RStudio_ (version 1.1.463; RStudio Team, 2016) with _R_ (version 3.5.2; R Core
 Team, 2018) for statistical analyses, with the main analyses carried out using the packages _psych_
