@@ -15,13 +15,11 @@ Addressing the [Guidelines for Safeguarding Good Research Practice](https://zeno
 3. Autor bzw. Autorin ist, wer einen genuinen, nachvollziehbaren Beitrag zu dem Inhalt einer wissenschaftlichen Text-, Daten- oder Softwarepublikation geleistet und der Veröffentlichung zugestimmt hat.
 
 4. Wann ein Beitrag genuin und nachvollziehbar ist, ist in jedem Einzelfall gesondert zu prüfen und hängt von dem betroffenen Fachgebiet ab. Ein entsprechender Beitrag liegt insbesondere vor, wenn ein Wissenschaftler bzw. eine Wissenschaftlerin in wissenschaftserheblicher Weise an
-
-- der Entwicklung und Konzeption des Forschungsvorhabens oder
-- der Erarbeitung, Erhebung, Beschaffung, Bereitstellung der Daten, der Software, der Quellen oder
-- der Analyse/Auswertung oder Interpretation der Daten, Quellen und an den aus diesen folgenden Schlussfolgerungen oder
-- an der Entwicklung wissenschaftlicher Ergebnisse oder
-- am Verfassen des Manuskripts
-
++ der Entwicklung und Konzeption des Forschungsvorhabens oder
++ der Erarbeitung, Erhebung, Beschaffung, Bereitstellung der Daten, der Software, der Quellen oder
++ der Analyse/Auswertung oder Interpretation der Daten, Quellen und an den aus diesen folgenden Schlussfolgerungen oder
++ an der Entwicklung wissenschaftlicher Ergebnisse oder
++ am Verfassen des Manuskripts
 mitgewirkt hat.
 
 5. Eine Ehrenautorschaft, bei der gerade kein solcher Beitrag geleistet wurde, ist nicht zulässig. Eine Leitungs- oder Vorgesetztenfunktion begründet für sich allein keine Autorschaft.** 
