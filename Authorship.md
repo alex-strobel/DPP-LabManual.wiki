@@ -12,7 +12,7 @@ Addressing the [Guidelines for Safeguarding Good Research Practice](https://zeno
 
 2. Autorinnen und Autoren wählen das Publikationsorgan unter Berücksichtigung seiner Qualität und Sichtbarkeit im jeweiligen Diskursfeld sorgfältig aus. Wissenschaftlerinnen und Wissenschaftler, die die Funktion von Herausgeberinnen und Herausgebern übernehmen, prüfen sorgfältig, für welche Publikationsorgane sie diese Aufgabe übernehmen. Neben Publikationen in Büchern und Fachzeitschriften kommen insbesondere auch Fachrepositorien, Daten- und Softwarerepositorien sowie Blogs in Betracht. Ein neues oder unbekanntes Publikationsorgan wird auf seine Seriosität hin geprüft. Ein wesentliches Kriterium bei der Auswahl-entscheidung besteht darin, ob das Publikationsorgan eigene Richtlinien zur guten wissenschaftlichen Praxis etabliert hat. Die wissenschaftliche Qualität eines Beitrags hängt nicht von dem Publikationsorgan ab, in dem er öffentlich zugänglich gemacht wird.
 
-**3. Autor bzw. Autorin ist, wer einen genuinen, nachvollziehbaren Beitrag zu dem Inhalt einer wissenschaftlichen Text-, Daten- oder Softwarepublikation geleistet und der Veröffentlichung zugestimmt hat.
+3. **Autor bzw. Autorin ist, wer einen genuinen, nachvollziehbaren Beitrag zu dem Inhalt einer wissenschaftlichen Text-, Daten- oder Softwarepublikation geleistet und der Veröffentlichung zugestimmt hat.
 
 (4) Wann ein Beitrag genuin und nachvollziehbar ist, ist in jedem Einzelfall gesondert zu prüfen und hängt von dem betroffenen Fachgebiet ab. Ein entsprechender Beitrag liegt insbesondere vor, wenn ein Wissenschaftler bzw. eine Wissenschaftlerin in wissenschaftserheblicher Weise an
 1. der Entwicklung und Konzeption des Forschungsvorhabens oder
