@@ -28,4 +28,4 @@ Check out the options `effectsize` offers:
 ?effectsize
 ```
 
-An ideal complement to èffectsize` is the R package [`pwr`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr). 
+An ideal complement to `effectsize` is the R package [`pwr`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr). 
