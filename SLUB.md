@@ -1,0 +1,3 @@
+Although it does not come with the most elegant abbreviation ever invented, the SLUB (short for Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden) is a valuable resource for our work. Apart from providing us with the literature we need, be it books or journal articles (of which the SLUB offers a great deal as online resource), it offers a number of further useful services, among them:
+
+- ...  
