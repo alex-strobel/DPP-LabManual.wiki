@@ -1,0 +1,3 @@
+To have access on several of the resources that [TU Dresden](https://tu-dresden.de), the [ZIH](https://tu-dresden.de/zih) or the [SLUB](https://www.slub-dresden.de) offer, you need to access them from within the TU Dresden environment, i.e., either from your office or from home via a Virtual Private Network (VPN). Read here how to use it on your machine: 
+
+- [VPN in the TU Dresden data network](https://tu-dresden.de/zih/dienste/service-katalog/arbeitsumgebung/zugang_datennetz/vpn)
