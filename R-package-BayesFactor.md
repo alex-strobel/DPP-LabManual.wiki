@@ -1,1 +1,1 @@
-tba
+This page will shortly introduce the R package `BayesFactor`. 
