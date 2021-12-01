@@ -30,4 +30,4 @@ points(rho[2], 0, pch = 19)
 text(max(axTicks(1)), max(axTicks(2)), paste0("BF10 = ", round(as.vector(BF10))))
 ```
 
-I this example, we achieve a correlation somewhat below .30 (.28 to be precise), and have a BF10 = 8935. That is, the data are about 9000 times more probable assuming there is a correlation than assuming there is none. 
+I this example, we achieve a correlation somewhat below .30 (.28 to be precise), and have a BF10 = 8935. That is, the data are about 9000 times more probable when assuming there is a correlation than when assuming there is none. 
