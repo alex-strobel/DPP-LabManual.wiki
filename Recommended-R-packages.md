@@ -12,6 +12,7 @@ Here is a list of R packages you should have installed:
   
 # Statistical analysis
 
+- [BayesFactor](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-BayesFactor) lets you do Bayesian statistics for a number of tests including correlation analysis, *t*-tests or ANOVA
 - [lavaan](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-lavaan) is the package to go for when you want to do structural equation modeling, latent state-trait analysis, latent growth curve or latent change score modeling or or even simple path analysis including mediation analysis
 - [psych](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-psych) offers a lot of functions for individual differences research including calculating reliability and running factor analysis
 
