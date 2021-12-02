@@ -1,0 +1,1 @@
+OSF is short for [Open Science Framework](https://osf.io), an open platform that supports collaborative research and open science. This page will soon introduce OSF in more detail and provide some information on how to use it.
