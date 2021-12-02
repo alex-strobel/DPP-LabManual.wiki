@@ -1,0 +1,1 @@
+[AsPredicted](https://aspredicted.org) is a platform for easy preregistration of scientific studies.  
