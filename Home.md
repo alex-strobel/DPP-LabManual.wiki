@@ -1,7 +1,7 @@
 Welcome to the DPP-LabManual Wiki! 
 
 Every member of AG.DPP should feel both *free* and *obliged* to add Wiki entries on issues they are knowledgeable of. 
-If we learn something new that could be of use for other team members, we add a Wiki entry using [Markdown](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) (pro tip: is you want to use greek symbols, do it like this: &alpha; or $Omega;). 
+If we learn something new that could be of use for other team members, we add a Wiki entry using [Markdown](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) (pro tip: is you want to use greek symbols, do it like this: &alpha; or &Omega;). 
 If it is more complicated, we add a *Manual* or *Routines* page. 
 If it is even more complicated, we create a separate project and link it to this one.
 And if it is a recipe, we better copy it to our Discord channel (and do not forget to add a [matching GIF](https://tenor.com/view/the-crazy-gorilla-comedy-channel-comedian-univision-creator-network-its-a-family-recipe-gif-13770130)).
