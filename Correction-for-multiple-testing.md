@@ -1,3 +1,3 @@
 # Introduction
 
-When we do statistics using the frequentist approach, we usually have the conventional threshold for significant findings, i.e., &alpha; = .05. 
+When we test a hypothesis using the frequentist approach, we typically say that the test was significant, if the *p* < .05. 
