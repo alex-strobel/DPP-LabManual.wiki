@@ -43,20 +43,29 @@ The respective references would look like this:
 
 # Citing other software
 
-For other, especially commercial software bundles, you cite the software including its version as well as the company including its location. Here a few examples of commercial software commonly used in our lab:
+For other, especially commercial software bundles, you cite the software including its version as well as the company including its location. Here a few examples of commercial software commonly used in our lab, incl. their citations as suggested by the developers:
 
 <!-- 
 pls someone add examples of how to provide this information in the text and how the reference would look like 
 --> 
 
 - BrainVision Analyzer
+> In text: BrainVision Analyzer, Version 2.2.0, Brain Products GmbH, Gilching, Germany
+> In the reference section: BrainVision Analyzer (Version 2.2.0) [Software]. (2019). Gilching, Germany: Brain Products GmbH.
 - BrainVision Recorder
+> In text: BrainVision Recorder, Version 1.23.0001, Brain Products GmbH, Gilching, Germany
+> In the reference section: BrainVision Recorder (Version 1.23.0001) [Software]. (2020). Gilching, Germany: Brain Products GmbH.
 - jamovi
+> In the reference section: The jamovi project (2021). jamovi (Version 1.6) [Computer Software]. Retrieved from https://www.jamovi.org.
 - JASP
+> In the reference section: JASP Team (2021). JASP (Version 0.16) [Computer software].
 - MATLAB
+> In the reference section: MATLAB. (2018). 9.7.0.1190202 (R2019b). Natick, Massachusetts: The MathWorks Inc.
 - SPSS
+> In the reference section: IBM Corp. Released 2020. IBM SPSS Statistics for Windows, Version 27.0. Armonk, NY: IBM Corp.
 
 Not to forget MATLAB plugins such as:
 
-- eeglab
+- EEGLAB
+> Delorme, A. & Makeig, S. EEGLAB: An open source toolbox for analysis of single-trial EEG dynamics including independent component analysis. J. Neurosci. Methods 134, 9–21 (2004).
 - SPM
