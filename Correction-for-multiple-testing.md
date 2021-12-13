@@ -1,6 +1,6 @@
 # Introduction
 
-When we test a hypothesis using the frequentist approach, we typically say that the test was significant, if *p* < .05. Yet, if we test the same hypothesis multiple times, 5% if these tests will produce significant results per chance. As an example: You hypothesise that Neuroticism is negatively correlated with overall well-being. You assess the former using the NEO-PI-R and the later via the WH=-5 self-report questionnaire. If you now correlate the six Neuroticism facts with the WHO-5 total score, you need to correct for multiple testing because you test the same hypothesis six times (for each facet). 
+When we test a hypothesis using the frequentist approach, we typically say that the test was significant, if *p* < .05. Yet, if we test the same hypothesis multiple times, 5% if these tests will produce significant results per chance. As an example: You hypothesise that Neuroticism is negatively correlated with overall well-being. You assess the former using the NEO-PI-R and the later via the WH0-5 self-report questionnaire. If you now correlate the six Neuroticism facts with the WHO-5 total score, you need to correct for multiple testing because you test the same hypothesis six times (for each facet). 
 
 ## Bonferroni correction
 
@@ -40,5 +40,13 @@ The `corr.test` function of the *psych* package per default gives you Holm-corre
 
 ## FDR correction
 
-This method aims to control the **F**alse **D**iscovery **R**ate. Similarly to the *Holm* method, the *p*-values are sorted in ascending order.      
-  
+This method aims to control the **F**alse **D**iscovery **R**ate. Similarly to the *Holm* method, the *p*-values are sorted in ascending order ... <!-- could someone pls add some explanation here? -->
+
+## Other correction methods
+
+The `p.adjust` function of the base R *stats* package provides you with a number of common methods to correct for multiple testing. Unfortunately, the help-page of this function isn't helpful at all when it comes to understand how these methods work and how they differ. Yet, you might want to see this as a learning opportunity to find out by yourself ...
+
+## Suggested correction method
+
+Occam's razor suggests that among several explanations for a phenomenon, the simpler one is most likely true. Transposing this principle to multiple testing, I suggest that the simpler one is most likely the most appropriate. While I am really fond of the *matrix spectral decomposition* method because it made sense for most of my correction for multiple testing issues in the past, I acknowledge that it does not come as a simple method that can easily explained. Hence, if you already have a lot to explain, *matrix spectral decomposition* might not the correction method to go for. Depending on the audience you want to address, you should choose the *Holm* method for correlational research for personality research and alike and the *FDR* method for neuroscientific research.
+
