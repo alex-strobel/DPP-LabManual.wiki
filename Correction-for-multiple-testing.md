@@ -40,5 +40,5 @@ The `corr.test` function of the *psych* package per default gives you Holm-corre
 
 ## FDR correction
 
-This method is quite similar to the *Holm* correction. It aims to control the *F*alse *D*iscovery *R*ate.     
+This method aims to control the **F**alse **D**iscovery **R**ate. Similarly to the *Holm* method, the *p*-values are sorted in ascending order.      
   
