@@ -8,4 +8,8 @@ The most often (and most often inappropriately) used method to correct for multi
 
 **&alpha;' = 0.05/*k***
 
-where *k* is the number of tests performed on the same hypothesis  
+where *k* is the number of tests performed on the same hypothesis. This method is very conservative (i.e., tends to over-correct) because it requires that the test performed are independent from each other. In the case of the Neuroticism facets, this is clearly not the case, because they naturally correlate.
+
+## Matrix spectral decomposition
+
+The best way in such a case is to determine the number of independent variables in your data set via so-called *matrix spectral decomposition*. This method resembles *Principal Components Analysis (PCA)* as it tries to find the number of independent data  
