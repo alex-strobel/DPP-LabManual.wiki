@@ -34,9 +34,11 @@ mspd(cor(df))
 
 This give us 4.73 as Bonferroni-correction factor (instead of 6), the resulting adjusted &alpha;-level would be .01 (instead of .008) which can make a difference. Yet, while I believe that this method is the most straightforward, it is not that common in other fields as molecular genetics. Therefore, you would need to describe the method and its advantages, but still you might leave the impression that you employed some odd correction method where more common methods might have been used.
 
-# Holm correction
+## Holm correction
 
 The `corr.test` function of the *psych* package per default gives you Holm-corrected *p*-values, and for a reason: With the so-called *Bonferroni-Holm correction*, you sort the *p*-values from the lowest to the highest. If the lowest *p*-value survives the Bonferroni-corrected level (in our example &alpha;' = .05/6 ~ .008), the next higher *p*-value is evaluated via &alpha;' = .05/5 = .01, and if it survives that threshold, the next higher *p*-value is evaluated via &alpha;' = .05/4 = .0125 and so on. That way, you progressively become more liberal in evaluating you *p*-values.
 
-   
+## FDR correction
+
+This method is quite similar to the *Holm* correction. It aims to control the *F*alse *D*iscovery *R*ate.     
   
