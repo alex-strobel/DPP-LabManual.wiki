@@ -12,7 +12,7 @@ where *k* is the number of tests performed on the same hypothesis. This method i
 
 ## Matrix spectral decomposition
 
-The best way in such a case is to determine the number of independent variables in your data set via so-called *matrix spectral decomposition*. This method was proposed by [Nyholt (2004)](https://doi.org/10.1086%2F383251) in the context of molecular genetic association studies and resembles *Principal Components Analysis (PCA)*. To determine the number of independent variables constituting your correlation matrix, you can use the [`mspd`](https://github.com/alex-strobel/DPP-LabManual/blob/main/Functions/mspd.R) function:
+The best way in such a case is to determine the number of independent variables in your data set via so-called *matrix spectral decomposition*. This method was proposed by [Nyholt (2004)](https://doi.org/10.1086/383251) in the context of molecular genetic association studies and resembles *Principal Components Analysis (PCA)*. To determine the number of independent variables constituting your correlation matrix, you can use the [`mspd`](https://github.com/alex-strobel/DPP-LabManual/blob/main/Functions/mspd.R) function:
 
 ```
 mspd <- function(corr.mat) {
