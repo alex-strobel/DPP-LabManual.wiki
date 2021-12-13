@@ -12,7 +12,7 @@ where *k* is the number of tests performed on the same hypothesis. This method i
 
 ## Matrix spectral decomposition
 
-The best way in such a case is to determine the number of independent variables in your data set via so-called *matrix spectral decomposition*. This method resembles *Principal Components Analysis (PCA)*. To determine the number of independent variables constituting your correlation matrix (of, in this example, the six Neuroticism facets plus the WHO-5 scale), you can use the [`mspd`](https://github.com/alex-strobel/DPP-LabManual/blob/main/Functions/mspd.R) function:
+The best way in such a case is to determine the number of independent variables in your data set via so-called *matrix spectral decomposition*. This method was proposed by [Nyholt (2004)](https://doi.org/10.1086%2F383251) in the context of molecular genetic association studies and resembles *Principal Components Analysis (PCA)*. To determine the number of independent variables constituting your correlation matrix, you can use the [`mspd`](https://github.com/alex-strobel/DPP-LabManual/blob/main/Functions/mspd.R) function:
 
 ```
 mspd <- function(corr.mat) {
@@ -23,3 +23,14 @@ mspd <- function(corr.mat) {
   return(Veff)
 }
 ```
+
+In our example, the six Neuroticism facets plus the WHO-5 scale would correlate to about *r* = .50. After having sourced the [`randcorr`](https://github.com/alex-strobel/DPP-LabManual/blob/main/Functions/randcorr.R) function, we employ the `mspd` function above to determine how many independent variables underlie our correlation matrix.
+
+```
+set.seed(242)
+df = randcorr(.5,256,6)
+mspd(cor(df))
+```
+
+This give us 4.73 as Bonferroni-correction factor (instead of 6), the resulting adjusted &alpha;-level would be .01 (instead of .008) which can make a difference 
+  
