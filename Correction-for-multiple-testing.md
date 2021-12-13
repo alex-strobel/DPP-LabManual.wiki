@@ -36,5 +36,7 @@ This give us 4.73 as Bonferroni-correction factor (instead of 6), the resulting 
 
 # Holm correction
 
-The `corr.test` function of the *psych* package per default gives you Holm-corrected *p*-values, and for a reason: With the so-called *Bonferroni-Holm correction*, you sort the *p*-values from the lowest to the highest. If the lowest *p*-value survives the Bonferroni-corrected level (in our example &alpha;'= .05/6 ~ .008), the next *p*-value is evaluated via &alpha;'= .05/5 ~ .01.  
+The `corr.test` function of the *psych* package per default gives you Holm-corrected *p*-values, and for a reason: With the so-called *Bonferroni-Holm correction*, you sort the *p*-values from the lowest to the highest. If the lowest *p*-value survives the Bonferroni-corrected level (in our example &alpha;' = .05/6 ~ .008), the next higher *p*-value is evaluated via &alpha;' = .05/5 = .01, and if it survives that threshold, the next higher *p*-value is evaluated via &alpha;' = .05/4 = .0125 and so on. That way, you progressively become more liberal in evaluating you *p*-values.
+
+   
   
