@@ -6,6 +6,8 @@ When we test a hypothesis using the frequentist approach, we typically say that 
 
 The most often (and most often inappropriately) used method to correct for multiple testing is the Bonferroni method:
 
-`&alpha;' = 0.05/*k*`
+```
+&alpha;' = 0.05/*k*
+```
 
 where *k* is the number of tests performed on the same hypothesis  
