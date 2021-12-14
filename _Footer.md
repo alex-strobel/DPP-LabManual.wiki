@@ -1,1 +1,1 @@
-We always comment our code! (Change this footer as you like!)
+ProTip of the day: You can write greek symbols in markdown via, e.g., `&alpha;`.
