@@ -54,4 +54,4 @@ Of the described correction procedures, the Bonferroni is the most conservative,
 - Depending on the audience you want to address, you may want to choose the *Holm* method for correlational research and alike and the *FDR* method for neuroscientific research because these methods are known in the respective fields, so it will be less likely that some reviewer raises doubt on your correction method. 
 - Depending on how conservative you want to be in your correction, *Holm* would be the method of choice unless your tests are independent from each other (i.e., the variables in question do not correlate), then *Bonferroni* would be the method of choice.     
 
-In any case, *make your choice in advance* and do not decide after you know the results. Also consider the multiple testing issue in your power analysis
+In any case, *make your choice in advance* and do not decide after you know the results. Also consider the multiple testing issue in your power analysis! In our example,  
