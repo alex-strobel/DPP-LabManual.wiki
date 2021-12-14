@@ -40,7 +40,7 @@ The `corr.test` function of the *psych* package per default gives you Holm-corre
 
 ## FDR correction
 
-This method aims to control the **F**alse **D**iscovery **R**ate. Similarly to the *Holm* method, the *p*-values are sorted, but this time in descending order. The highest *p*-value is compared against the conventional &alpha-level and if it is significant, testing is stopped and all smaller *p*-values are significant as well. If the largest *p*-value is not significant, then the next lower *p*-value is compared against &alpha;/2, and if it is significant, again testing is stopped and all smaller *p*-values are significant as well. If it is not significant, then the next lower *p*-value is compared against &alpha;/3, and so forth.
+This method aims to control the **F**alse **D**iscovery **R**ate. Similarly to the *Holm* method, the *p*-values are sorted, but this time in descending order. The highest *p*-value is compared against the conventional &alpha;-level and if it is significant, testing is stopped and all smaller *p*-values are significant as well. If the largest *p*-value is not significant, then the next lower *p*-value is compared against &alpha;/2, and if it is significant, again testing is stopped and all smaller *p*-values are significant as well. If it is not significant, then the next lower *p*-value is compared against &alpha;/3, and so forth.
 
 ## Other correction methods
 
