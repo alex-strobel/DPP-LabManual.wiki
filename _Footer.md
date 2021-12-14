@@ -1,1 +1,1 @@
-We always comment our code!
+We always comment our code! (Change this footer as you like!)
