@@ -1,0 +1,1 @@
+This footer is expected to contain an ever-changing motto to remind us on the core principles of science. Who wants to begin?
