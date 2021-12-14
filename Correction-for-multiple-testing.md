@@ -8,7 +8,7 @@ The most often (and most often inappropriately) used method to correct for multi
 
 **&alpha;' = 0.05/*k***
 
-where *k* is the number of tests performed on the same hypothesis. This method is very conservative (i.e., tends to over-correct) because it requires that the test performed are independent from each other. In the case of the Neuroticism facets, this is clearly not the case, because they naturally correlate. So what correction would be more appropriate in this case?
+where *k* is the number of tests performed on the same hypothesis. This method is very conservative (i.e., tends to over-correct) because it requires that the test performed are independent from each other. In the case of the Neuroticism facets, this is clearly not the case, because they naturally correlate. So what correction would be more appropriate in this case? 
 
 ## Matrix spectral decomposition
 
@@ -32,7 +32,7 @@ df = randcorr(.5,256,6)
 mspd(cor(df))
 ```
 
-This give us 4.73 as Bonferroni-correction factor (instead of 6), the resulting adjusted &alpha;-level would be .01 (instead of .008) which can make a difference. Yet, while I believe that this method is the most straightforward, it is not that common in other fields as molecular genetics. Therefore, you would need to describe the method and its advantages, but still you might leave the impression that you employed some odd correction method where more common methods might have been used.
+This give us 4.73 as Bonferroni-correction factor (instead of 6), the resulting adjusted &alpha;-level would be .0105 (instead of .0083) which can make a difference. Yet, while I believe that this method is the most straightforward, it is not that common in other fields as molecular genetics. Therefore, you would need to describe the method and its advantages, but still you might leave the impression that you employed some odd correction method where more common methods might have been used.
 
 ## Holm correction
 
@@ -40,7 +40,7 @@ The `corr.test` function of the *psych* package per default gives you Holm-corre
 
 ## FDR correction
 
-This method aims to control the **F**alse **D**iscovery **R**ate. Similarly to the *Holm* method, the *p*-values are sorted in ascending order ... <!-- could someone pls add some explanation here? -->
+This method aims to control the **F**alse **D**iscovery **R**ate. Similarly to the *Holm* method, the *p*-values are sorted, but this time in descending order. The highest *p*-value is compared against the conventional &alpha-level and if it is significant, testing is stopped and all smaller *p*-values are significant as well. If the largest *p*-value is not significant, then the next lower *p*-value is compared against &alpha;/2, and if it is significant, again testing is stopped and all smaller *p*-values are significant as well. If it is not significant, then the next lower *p*-value is compared against &alpha;/3, and so forth.
 
 ## Other correction methods
 
@@ -48,5 +48,10 @@ The `p.adjust` function of the base R *stats* package provides you with a number
 
 ## Suggested correction method
 
-Occam's razor suggests that among several explanations for a phenomenon, the simpler one is most likely true. Transposing this principle to multiple testing, I suggest that the simpler one is most likely the most appropriate. While I am really fond of the *matrix spectral decomposition* method because it made sense for most of my correction for multiple testing issues in the past, I acknowledge that it does not come as a simple method that can easily be explained. Hence, if you already have a lot to explain in your *Statistical analysis* section, *matrix spectral decomposition* might not the correction method to go for. Depending on the audience you want to address, you may want to choose the *Holm* method for correlational research and alike and the *FDR* method for neuroscientific research.
+Of the described correction procedures, the Bonferroni is the most conservative, FDR the least, Holm falling somewhere in between, and for matrix spectral decomposition, it depends on how highly the variables intercorrelate. So which one to choose? 
 
+- Depending on how transparent you want to be about your correction for multiple testing, consider the following: Occam's razor suggests that among several explanations for a phenomenon, the simpler one is more likely to be true. Transferring this principle to multiple testing, one could assume that the simpler one is most likely the most appropriate. While I am really fond of the *matrix spectral decomposition* method because it made sense for most of my correction for multiple testing issues in the past, I acknowledge that it does not come as a simple method that can easily be explained. Hence, if you already have a lot to explain in your *Statistical analysis* section, *matrix spectral decomposition* might not be the correction method to go for. 
+- Depending on the audience you want to address, you may want to choose the *Holm* method for correlational research and alike and the *FDR* method for neuroscientific research because these methods are known in the respective fields, so it will be less likely that some reviewer raises doubt on your correction method. 
+- Depending on how conservative you want to be in your correction, *Holm* would be the method of choice unless your tests are independent from each other (i.e., the variables in question do not correlate), then *Bonferroni* would be the method of choice.     
+
+In any case, *make your choice in advance* and do not decide after you know the results. Also consider the multiple testing issue in your power analysis
