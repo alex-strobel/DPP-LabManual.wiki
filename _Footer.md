@@ -1,1 +1,1 @@
-ProTip of the day: You can write greek symbols in markdown via, e.g., `&alpha;`.
+ProTip of the day: On GitHub, you can write greek symbols in markdown via, e.g., `&alpha;`.
