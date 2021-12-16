@@ -10,7 +10,15 @@ Yet, even if we like these colleagues and if our name will be known to them (bec
 
 ## Structure and tone
 
-We always start with a short summary of what was done in the study (or studies) the manuscript reports on to make clear (and for ourselves sure) that we have read the manuscript and understand what it is about. We then list the issues we have with the manuscript and number them consecutively, i.e., we add our Open Science statements (see below) if necessary as points 1 and 2, then list major issues as, e.g., 3. to 6., followed by minor issues listed as 7. to 12. This will make it much easier for the authors to address our comments .    
+We always start with a short summary of what was done in the study (or studies) the manuscript reports on to make clear (and for ourselves sure) that we have read the manuscript and understand what it is about. We then give an overall evaluation of the quality of the manuscript and of the extent to which it adds (or does not add) to the literature. Here is an example for a positive evaluation:
+
+> This research makes an important contribution to the literature on ... by providing compelling evidence that ... It is expected that it will generate a large number of follow-up research and thus will help to tackle the so far unresolved question how ...
+
+An example for a rather negative evaluation:
+
+> While the research project described in this manuscript set out to answer why ..., in my opinion, the authors did not convincingly demonstrate evidence for their claim. 
+      
+Afterwards we list the issues we have with the manuscript and number them consecutively, i.e., we add our Open Science statements (see below) if necessary as points 1 and 2, then list major issues as, e.g., 3. to 6., followed by minor issues listed as 7. to 12. This will make it much easier for the authors to address our comments .    
 
 ## Open Science
 
