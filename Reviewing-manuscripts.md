@@ -14,4 +14,4 @@ Also, if the manuscript does not contain a statement on open data and code, we w
 
 > "Being strongly committed to open and transparent research, I request that the authors make their data and code (and ideally all other material necessary to reproduce their results) openly available on a reliable repository such as OSF (https://osf.io) or add a statement to their manuscript why they cannot do so."
 
-If the authors do not convincingly address these two issues, we should feel free to withdraw from review or recommend rejection.
+If the authors do not convincingly address these two issues, we should feel free to withdraw from review or recommend rejection (see the [Peer Reviewers' Openness Initiative](https://www.opennessinitiative.org) for details).
