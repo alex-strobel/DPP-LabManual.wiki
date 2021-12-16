@@ -2,7 +2,7 @@
 
 Peer review is an essential quality assurance measure in science. So, whenever we feel competent to review a manuscript and have enough time to do so in time, we accept a review request. As regards the time constraint, one review per one or two months should be ok. Someone said, one review per manuscript you submitted by yourself would be a good rule of thumb. I am not sure whether this works, but one may try ...
 
-Yet, when from reading the abstract of the manuscript you are requested to review, it becomes clear that certain standards are not met (e.g., sample size is way too low and/or the effect in question is rather unlikely to exist in the population, language is insufficient, statistical analyses are flawed etc.), we should refrain from reviewing if we not really have time to do so anyway (which is always). 
+When from reading the abstract of the manuscript you are requested to review, it becomes clear that certain standards are not met (e.g., sample size is way too low and/or the effect in question is rather unlikely to exist in the population, language is insufficient, statistical analyses are flawed etc.), we should refrain from reviewing if we not really have time to do so anyway (which is always). 
 
 Often, some colleagues will suggest us as reviewers, and in such cases, we should of course accept the review as long as we like these colleagues. If we know them, but not like them, we should refrain from review because we will be biased in one way (reading the manuscript all too critical) or another (realising that we are reading the manuscript all too critical, we may want to counteract and eventually write a too positive review).    
 
