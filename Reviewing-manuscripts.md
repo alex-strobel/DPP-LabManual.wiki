@@ -6,7 +6,7 @@ When from reading the abstract of the manuscript you are requested to review, it
 
 Often, some colleagues will suggest us as reviewers, and in such cases, we should of course accept the review as long as we like these colleagues. If we know them, but not like them, we should refrain from review because we will be biased in one way (reading the manuscript all too critical) or another (realising that we are reading the manuscript all too critical, we may want to counteract and eventually write a too positive review).    
 
-Yet, even if we like these colleagues and if our name will be known to the review (because we reviewed for, e.g., some *Frontiers* journal or decided to sign our reviews, an idea I personally am fond of), we should not refrain from acting as outlined below under *Open Science*, even if this may cause trouble for our friends. 
+Yet, even if we like these colleagues and if our name will be on the review (because we reviewed for, e.g., some *Frontiers* journal or decided to sign our review anyway, an idea I personally am fond of), we should not refrain from acting as outlined below under *Open Science*, even if this may cause trouble for our friends. 
 
 ## Structure and tone
 
