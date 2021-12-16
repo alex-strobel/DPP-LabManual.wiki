@@ -1,6 +1,6 @@
 ## Which manuscripts one should accept to review (and which not)
 
-Peer review is an essential quality assurance measure in science. So, whenever we feel competent to review a manuscript and have enough time to do so in time, we accept a review request. As regards the time constraint, one review per one or two months should be ok. Someone said, one review per manuscript you submitted by yourself would be a good rule of thumb. I am not sure whether this works, but one may try ...
+Peer review is an essential quality assurance measure in science. So, whenever we feel competent to review a manuscript and have enough time to do so in time, we accept a review request. As regards the time constraint, one review per one or two months should be ok. Someone said, one review per manuscript you submitted by yourself in a given time window would be a good rule of thumb. I am not sure whether this works, but one may try ...
 
 When from reading the abstract of the manuscript you are requested to review, it becomes clear that certain standards are not met (e.g., sample size is way too low and/or the effect in question is rather unlikely to exist in the population, language is insufficient, statistical analyses are flawed etc.), we should refrain from reviewing if we not really have time to do so anyway (which is always). 
 
