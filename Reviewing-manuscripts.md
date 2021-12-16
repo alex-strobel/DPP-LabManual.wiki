@@ -12,11 +12,13 @@ Yet, even if we like these colleagues and if our name will be known to them (bec
 
 We always start with a short summary of what was done in the study (or studies) the manuscript reports on to make clear (and for ourselves sure) that we have read the manuscript and understand what it is about. We then give an overall evaluation of the quality of the manuscript and of the extent to which it adds (or does not add) to the literature. Here is an example for a positive evaluation:
 
-> This research makes an important contribution to the literature on ... by providing compelling evidence that ... It is expected that it will generate a large number of follow-up research and thus will help to tackle the so far unresolved question how ...
+> This research makes an important contribution to the literature on ... by providing compelling evidence that ... It is expected that it will generate a number of follow-up research and thus will help to tackle the so far unresolved question how ...
 
 An example for a rather negative evaluation:
 
-> While the research project described in this manuscript set out to answer why ..., in my opinion, the authors did not convincingly demonstrate evidence for their claim. 
+> While the research project described in this manuscript set out to answer why ..., in my opinion, the authors did not convincingly provide evidence for their claim.
+
+As regards tone: We always are polite! Even if we think that the manuscript and/or the study performed is rubbish, we consider that the authors put some or even _a lot of_ effort in this study. Perhaps they didn't know better, perhaps they were forced to perform poor research for one reason or another, perhaps they hadn't the resources to run the study as it should have been run and so on. We also consider what we would think and feel if we would get the review we are about to write.  
       
 Afterwards we list the issues we have with the manuscript and number them consecutively, i.e., we add our Open Science statements (see below) if necessary as points 1 and 2, then list major issues as, e.g., 3. to 6., followed by minor issues listed as 7. to 12. This will make it much easier for the authors to address our comments .    
 
