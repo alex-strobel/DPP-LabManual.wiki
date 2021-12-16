@@ -42,4 +42,12 @@ If the authors do not convincingly address these two issues, we should feel free
 
 ## Overall recommendation
 
-We will most likely be asked to rate the quality of the manuscript on a 0-100 scale. I have the impression that this scale somehow resembles that of ratings for wines from Bordeaux chateaux: If the rating is not above 90, no one will buy them. So if we are convinced of the quality of the manuscript, we should give a 90+ rating, even if we have a number of (addressable) issues with the manuscript.   
+We will most likely be asked to rate the quality of the manuscript on a 0-100 scale. I have the impression that this scale somehow resembles that of ratings for wines from Bordeaux chateaux: If the rating is not above 90, no one will buy them. So if we are convinced of the quality of the manuscript, we should give a 90+ rating, even if we have a number of (addressable) issues with the manuscript. 
+
+## Re-review
+
+There is this German saying "Beim ersten bist Du frei, beim zweiten bist du Knecht". Although it does not perfectly capture what is meant here: If we agreed to review in a first round, we of course review in a second round (and all rounds that follow), unless we want to withdraw from review due to non-compliance of the authors with regard to Open Science issues.
+
+## Final remark
+
+We always write the reviews we would like to receive. That does not mean that we should be positive about bad manuscripts, but we should always be polite, appreciating, and constructive. And we should value and/or request Open Science practices!    
