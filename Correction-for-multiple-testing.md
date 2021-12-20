@@ -32,11 +32,11 @@ df = randcorr(.5,256,6)
 mspd(cor(df))
 ```
 
-This give us 4.73 as Bonferroni-correction factor (instead of 6), the resulting adjusted &alpha;-level would be .0105 (instead of .0083) which can make a difference. Yet, while I believe that this method is the most straightforward, it is not that common in other fields as molecular genetics. Therefore, you would need to describe the method and its advantages, but still you might leave the impression that you employed some odd correction method where more common methods might have been used.
+This gives us 4.73 as Bonferroni-correction factor (instead of 6), the resulting adjusted &alpha;-level would be .0105 (instead of .0083) which can make a difference. Yet, while I believe that this method is the most straightforward, it is not that common in other fields than molecular genetics. Therefore, you would need to describe the method and its advantages, but still you might leave the impression that you employed some odd correction method where more common methods might have been used.
 
 ## Holm correction
 
-The `corr.test` function of the *psych* package per default gives you Holm-corrected *p*-values, and for a reason: With the so-called *Bonferroni-Holm correction*, you sort the *p*-values from the lowest to the highest. If the lowest *p*-value survives the Bonferroni-corrected level (in our example &alpha;' = .05/6 ~ .008), the next higher *p*-value is evaluated via &alpha;' = .05/5 = .01, and if it survives that threshold, the next higher *p*-value is evaluated via &alpha;' = .05/4 = .0125 and so on. That way, you progressively become more liberal in evaluating your *p*-values.
+The `corr.test` function of the *psych* package per default gives you Holm-corrected *p*-values and it does so for a reason: It is just a not-so-conservative-but-still-valid version to control for multiple testing. With the so-called *Bonferroni-Holm correction*, you sort the *p*-values from the lowest to the highest. If the lowest *p*-value survives the Bonferroni-corrected level (in our example &alpha;' = .05/6 ~ .008), the next higher *p*-value is evaluated via &alpha;' = .05/5 = .01, and if it survives that threshold, the next higher *p*-value is evaluated via &alpha;' = .05/4 = .0125 and so on. That way, you progressively become more liberal in evaluating your *p*-values.
 
 ## FDR correction
 
@@ -56,4 +56,4 @@ Of the described correction procedures, the Bonferroni is the most conservative,
 
 In any case, *make your choice in advance* and do not decide after you know the results. Also consider the multiple testing issue in your power analysis! As you do not know the *p*-values in advance, you need to rely on either *Bonferroni* or (if you have some notion on the intercorrelation of the variables in question) *matrix spectral decomposition* to do so. In your preregistration, you could write something like:
 
-> For power calculation, we used a Bonferroni-corrected *p*-value of &alpha;' = .05/6 ~ .008 which together with an assumed effect size of *r* = .30 and a power of 1-&beta; = .95 yielded a sample size of *N* = 196. However, given that the variables in question are correlated, Bonferroni-correction is not appropriate for our correlation analysis, which is why we will use the Holm method to correct for multiple testing.   
+> For power calculation, we used a Bonferroni-corrected *p*-value of &alpha;' = .05/6 ~ .008 which together with an assumed effect size of *r* = .30 and a power of 1-&beta; = .95 yielded a sample size of *N* = 196. However, given that the variables in question are correlated, Bonferroni-correction is not appropriate for our correlation analysis, which is why we will use the Holm method to correct for multiple testing.
