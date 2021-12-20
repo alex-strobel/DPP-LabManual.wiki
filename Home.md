@@ -1,4 +1,4 @@
-Welcome to the DPP-LabManual Wiki! 
+Welcome to the DPP LabManual Wiki! 
 
 Every member of AG.DPP should feel both *free* and *obliged* to add Wiki entries on issues they are knowledgeable of. 
 If we learn something new that could be of use for other team members, we add a Wiki entry using [Markdown](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). 
