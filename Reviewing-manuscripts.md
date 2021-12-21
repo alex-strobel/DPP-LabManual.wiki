@@ -48,7 +48,15 @@ They will most likely be:
 - no effect size estimation
 - no limitations section in the Discussion
 
-The first of these points may seem the least important (although we always should insist on adding a paragraph on power considerations), because we can calculate the achieved power from the effect size and the sample size. Yet, often enough, some readers may not be so much into the power issue and simply rely on what is written in a manuscript, so we as reviewers need to make sure that all readers get adequate information on statistical power. Also, often enough, there is no effect size estimate in the manuscript and no other information that allows us to calculate one using the [`effectsize` package](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-effectsize). If so, we cannot thoroughly evaluate the outcome of the study and therefore request information on effect sizes or measures to calculate them (degrees of freedom along with a *t*- or *F*- statistic already will do) ...  
+The first of these points may seem the least important (although we always should insist on adding a paragraph on power considerations), because we can calculate the achieved power from the effect size and the sample size. Yet, often enough, some readers may not be so much into the power issue and simply rely on what is written in a manuscript, so we as reviewers need to make sure that all readers get adequate information on statistical power.
+
+Also, often enough, there is no effect size estimate in the manuscript and no other information that allows us to calculate one using the [`effectsize` package](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-effectsize). If so, we cannot thoroughly evaluate the outcome of the study and therefore request information on effect sizes or measures to calculate them (degrees of freedom along with a *t*- or *F*- statistic already will do) ...  
+
+While I want to acknowledge that adding a limitations section to the Discussion part of a manuscript is increasingly common, it often comes like it was copied from a text that outlines a typical manuscript structure. Yes, sample size is most of the time an issue, that one should have corrected for multiple testing but did not do so another (sometimes, not even a reason is given why not having done so, but at least it is acknowledged). (Lack of) generalisability is also an often voiced limitation, and yes, our own manuscripts will most likely also suffer from these very limitations. But would it be unfair to remind the authors of these limitations (just as we ourselves always remind us about the limitations of our own studies)? I guess no. And thinking of limitations: We should always try to discover further limitations when we review a manuscript. This is not meant to make the authors sad and stuff that they had not thought of this or that limitation by themselves. It is rather an exercise in detecting limitations that we might want to avoid in our own research. If we detect some further noteworthy limitations, we note them with due humility and *suggest* to add them to the limitations section.
+
+## Suggesting vs. requesting
+
+The above points have made it clear that there are several things we *request* so that we deem a manuscript publishable. However, there ma be some points that we personally would find more suitable but that cannot be substantiated on scientific grounds. We would *request* open data and code, but we would *suggest* to label a figure using a sans serif font. We would *request* a paragraph power considerations, but we would *suggest* a concluding paragraph outlining the take-home message.  
 
 ## Overall recommendation
 
@@ -56,7 +64,7 @@ We will most likely be asked to rate the quality of the manuscript on a 0-100 sc
 
 ## Re-review
 
-There is this German saying "Beim ersten bist Du frei, beim zweiten bist du Knecht". Although it does not perfectly capture what is meant here: If we agreed to review in a first round, we of course review in a second round (and all rounds that follow), unless we want to withdraw from review due to non-compliance of the authors with regard to Open Science issues.
+There is this German saying "Beim ersten bist Du frei, beim zweiten bist du Knecht". Although it does not perfectly capture what is meant here: If we agreed to review in a first round, we of course review in a second round (and all rounds that follow), unless we want to withdraw from review (or recommend rejection) due to non-compliance of the authors with regard to Open Science issues.
 
 ## Final remark
 
