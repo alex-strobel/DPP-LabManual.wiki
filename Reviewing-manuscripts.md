@@ -40,6 +40,16 @@ Also, if the manuscript does not contain a statement on open data and code, we w
 
 If the authors do not convincingly address these two issues, we should feel free to withdraw from review or recommend rejection (see the [Peer Reviewers' Openness Initiative](https://www.opennessinitiative.org) for details).
 
+## Additional major points
+
+They will most likely be:
+
+- no power calculation
+- no effect size estimation
+- no limitations section in the Discussion
+
+The first of these points may seem the least important (although we always should insist on adding a paragraph on power considerations), because we can calculate the achieved power from the effect size and the sample size. Yet, often enough, some readers may not be so much into the power issue and simply rely on what is written in a manuscript, so we as reviewers need to make sure that all readers get adequate information on statistical power. Also, often enough, there is no effect size estimate in the manuscript and no other information that allows us to calculate one using the [`effectsize` package](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-effectsize). If so, we cannot thoroughly evaluate the outcome of the study and therefore request information on effect sizes or measures to calculate them (degrees of freedom along with a *t*- or *F*- statistic already will do) ...  
+
 ## Overall recommendation
 
 We will most likely be asked to rate the quality of the manuscript on a 0-100 scale. I have the impression that this scale somehow resembles that of ratings for wines from Bordeaux chateaux: If the rating is not above 90, no one will buy them. So if we are convinced of the quality of the manuscript, we should give a 90+ rating, even if we have a number of (addressable) issues with the manuscript. 
