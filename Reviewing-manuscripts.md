@@ -56,7 +56,7 @@ While I want to acknowledge that adding a limitations section to the Discussion 
 
 ## Suggesting vs. requesting
 
-The above points have made it clear that there are several things we *request* so that we deem a manuscript publishable. However, there ma be some points that we personally would find more suitable but that cannot be substantiated on scientific grounds. We would *request* open data and code, but we would *suggest* to label a figure using a sans serif font. We would *request* a paragraph power considerations, but we would *suggest* a concluding paragraph outlining the take-home message.  
+The above points have made it clear that there are several things we *request* so that we deem a manuscript publishable. However, there may be some points that we personally would find more suitable but that cannot be substantiated on scientific grounds. We would *request* open data and code, but we would *suggest* to label a figure using a *sans serif* font. We may *request* a paragraph on power considerations, but we may only *suggest* a concluding paragraph outlining the take-home message.  
 
 ## Overall recommendation
 
