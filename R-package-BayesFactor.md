@@ -94,7 +94,7 @@ text(k, BF10[!is.na(match(prior_width, c(.01, .33, 1.00)))], pos = 1, offset = .
 par(mfrow = c(1, 2))
 ```
 
-Sorry for the messy syntax style in the code above (I will format it according to our [R programming style guide](https://github.com/alex-strobel/DPP-LabManual/wiki/R-programming-style-guide) as soon as I am in the mood for it). As you can see in Figure 1 ...
+Sorry for the messy syntax style in the code above (I will format it according to our [R programming style guide](https://github.com/alex-strobel/DPP-LabManual/wiki/R-programming-style-guide) as soon as I am in the mood for it). As you can see in Figure 1, prior choice directly affects the resulting posterior correlation and the Bayes factor, but in this example not so much that we would yield a substantially different posterior correlation and come to a different conclusion based on the respective BF10 if we chose a reasonable prior, i.e., the default priors of `BayesFactor` (&kappa; = 1/3, resulting in &rho; = ) and *JASP* (&kappa; = 1). If instead we had chosen an extremely narrow prior width of &kappa; = 1/100, things look different.  
 
 ![Bayes factor robustness check](https://github.com/alex-strobel/DPP-LabManual/blob/main/Images/Wiki/prior_width.jpg)
 
