@@ -1,6 +1,6 @@
 <!-- Author: Alex Strobel -->
 
-`BayesFactor` allows you to perform Bayesian statistics on many types of tests such as correlation analysis, *t*-tests, ANOVA, or multiple regression. You can both calculate Bayes factors (BF10, i.e., how probable are the data given that the alternative hypothesis is true) and posterior estimates of the effect size, for details see: 
+`BayesFactor` allows you to perform Bayesian statistics on many types of tests such as correlation analysis, *t*-tests, ANOVA, or multiple regression. You can both calculate Bayes factors (BF10, i.e., how probable are the data given that the alternative hypothesis is true) and posterior estimates of the effect size, for details see 
 
 ```
 ?BayesFactor
