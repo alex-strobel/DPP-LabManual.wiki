@@ -12,14 +12,18 @@ library(BayesFactor)
 # simulate some population correlation
 set.seed(242)
 x = rnorm(10^6)
-y = 0.3 * X + rnorm(10^6)
+y = 0.316 * x + rnorm(10^6)
 pop = data.frame(x, y)
+cor(pop)
+
+# draw an empirical sample
+emp = pop[sample(1:10^6, 256, replace = F), ]
 
 # get BF10 for correlation
-BF10 = correlationBF(x, y)
+BF10 = correlationBF(emp$x, emp$y)
 
 # get estimate for posterior
-posterior = correlationBF(x, y, posterior = T, iterations = 100000)
+posterior = correlationBF(emp$x, emp$y, posterior = T, iterations = 100000)
 
 # get median and 95% confidence interval for rho
 rho = quantile(posterior[, 1], c(.025,.5, .975))
