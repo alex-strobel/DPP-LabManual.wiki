@@ -32,4 +32,6 @@ text(max(axTicks(1)), max(axTicks(2)), paste0("BF10 = ", round(as.vector(BF10)))
 
 In this example, we achieve a correlation somewhat below .30 (.28 to be precise), and have a BF10 = 8935. That is, the data are about 9000 times more probable when assuming there is a correlation than when assuming there is none. 
 
-A crucial issue in Bayesian statistics is the adequate choice of the prior distribution, i.e., what we assume that is the case. 
+A crucial issue in Bayesian statistics is the adequate choice of the prior distribution, i.e., in our example what we assume is the population correlation. If we have some evidence on the effect size to be expected, we ideally could set the location (= the central tendency) of the distribution to that effect size, and if we are quite sure that the true correlation will fall somewhere near this effect size, we would set a rather narrow scale of the distribution (= dispersion). Yet, the `BayesFactor` package so far (2021-12-22) does not allow to set the assumed prior location, but only the prior scale (or width) via the `rscale` argument. In `correlationBF`, it is set to 1/3, while in *JASP*, the default is 1 (a so-called flat prior, see Figure 1, left panel), which is a bit odd because to my knowledge there is more or less the same group of people behind both tools.   
+
+Per default, a prior width of 1/3 is assumed, i.e., it is assumed that the most likely case is no population correlation, but smaller correlation may exist w   
