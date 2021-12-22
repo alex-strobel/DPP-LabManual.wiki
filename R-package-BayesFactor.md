@@ -93,3 +93,9 @@ text(k, BF10[!is.na(match(prior_width, c(.01, .33, 1.00)))], pos = 1, offset = .
 
 par(mfrow = c(1, 2))
 ```
+
+Sorry for the messy syntax style in the code above (I will format it according to our [R programming style guide](https://github.com/alex-strobel/DPP-LabManual/wiki/R-programming-style-guide) as soon as I am in the mood for it). As you can see in Figure 1 ...
+
+![Bayes factor robustness check](https://github.com/alex-strobel/DPP-LabManual/blob/main/Images/Wiki/prior_width.jpg)
+
+ 
