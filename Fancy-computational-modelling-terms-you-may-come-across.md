@@ -1,16 +1,17 @@
 <!-- Author: Alex Strobel -->
 
-Computational modelling is *the* hot thing to go for these days. Thing is: it's difficult! not only difficult to perform, but also difficult to understand. So here are some insights into this issue I came across.
+Computational modelling is *the* hot thing to go for these days. Thing is: it's difficult! Not only difficult to perform, but also difficult to understand, especially if your are a psychologist. So here are some insights into this issue I came across.
 
 - Prior 
 - Posterior
 - Policy
 
+
 Also, these guys really know their LaTeX so if you want to collaborate with them, better have some help pages at hand, e.g.:
 
 - ...
 
-Moreover, they often have a background in mathematics or physics, so you cannot count on a shared understanding of terms.
+Moreover, they often have a background in mathematics or physics, so you cannot count on a shared understanding of terms or symbols to use for certain things. I mean, you might get that &rho; is the symbol for a population correlation (or alternatively for a posterior correlation using Bayesian statistics). But what about ... tbc
 
 ...
  
