@@ -9,10 +9,11 @@ Here is an example for correlations:
 ```
 library(BayesFactor)
 
-# simulate some data
+# simulate some population correlation
 set.seed(242)
-x = rnorm(256)
-y = 0.3 * x + rnorm(256)
+x = rnorm(10^6)
+y = 0.3 * X + rnorm(10^6)
+pop = data.frame(x, y)
 
 # get BF10 for correlation
 BF10 = correlationBF(x, y)
@@ -30,7 +31,7 @@ points(rho[2], 0, pch = 19)
 text(max(axTicks(1)), max(axTicks(2)), paste0("BF10 = ", round(as.vector(BF10))))
 ```
 
-In this example, we achieve a correlation somewhat below .30 (.28 to be precise), and have a BF10 = 8935. That is, the data are about 9000 times more probable when assuming there is a correlation than when assuming there is none. 
+In this example, we simulate a population of 1.000.0000 individuals where a correlation of &rho; = .30 exists. We draw a sample of *N* = 256 participants and via `cor(emp$x, emp$y)` yield a correlation of *r* = .28. Employing Bayesian correlation using `correlationBF(emp$x, emp$y ...)` we yield a posterior correlation of &rho; = .27 with a BF10 = 3584.42. That is, the data are about 3584 times more probable when assuming there is a correlation than when assuming there is none. 
 
 A crucial issue in Bayesian statistics is the adequate choice of the prior distribution, i.e., in our example what we assume is the population correlation. If we have some evidence on the effect size to be expected, we ideally could set the location (= the central tendency) of the distribution to that effect size, and if we are quite sure that the true correlation will fall somewhere near this effect size, we would set a rather narrow scale of the distribution (= dispersion). Yet, the `BayesFactor` package so far (2021-12-22) does not allow to set the assumed prior location, but only the prior scale (or width) via the `rscale` argument. In `correlationBF`, it is set to 1/3, while in *JASP*, the default is 1 (a so-called flat prior, see Figure 1, left panel), which is a bit odd because to my knowledge there is more or less the same group of people behind both tools.   
 
