@@ -7,7 +7,7 @@ Computational modelling is *the* hot thing to go for these days. Thing is: it's 
 - Policy
 
 
-Also, these guys really know their LaTeX so if you want to collaborate with them, better have some help pages at hand, e.g.:
+Also, these people really know their LaTeX so if you want to collaborate, better have some help pages at hand, e.g.:
 
 - ...
 
