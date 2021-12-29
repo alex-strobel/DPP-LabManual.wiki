@@ -24,7 +24,7 @@ Issues to elaborate on:
 
 ## Further issues
 
-Also, modelling people really know their Python, MATLAB, R, and LaTeX so if you want to collaborate, better have some help pages at hand, e.g.:
+Also, modelling people really know their Python, MATLAB, R, and LaTeX, so if you want to collaborate, better have some help pages at hand, e.g.:
 
 - ...
 
