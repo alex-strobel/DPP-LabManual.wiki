@@ -6,11 +6,11 @@ Properly naming things (and formatting them) is sometimes essential. This is mos
 
 In prose, using the same term all the time is regarded as something one should avoid. That is why in the popular media you read about Michael Schumacher (a person who holds seven wold championship titles in Formula 1 racing, has been born in Kerpen, Germany, and who after a severe skiing accident has been spared from the media at all) something like this:
 
-> Michael Schumacher won seven wold championship titles in Formula 1 racing. The Kerpener has since then faced a severe skiing accident. The fate of the former Formula 1 champion remains a mystery since then.   
+> Michael Schumacher won seven wold championship titles in Formula 1 racing. The Kerpener then faced a severe skiing accident in 2013. The fate of the former Formula 1 champion remains a mystery since then.   
 
 In scientific "prose" you would instead write:
 
-> Michael Schumacher won seven wold championship titles in Formula 1 racing. Michael Schumacher has since then faced a severe skiing accident. The fate of Michael Schumacher remains unknown since then.   
+> Michael Schumacher won seven wold championship titles in Formula 1 racing. Michael Schumacher faced a severe skiing accident in 2013. The fate of Michael Schumacher remains unknown since then.   
 
 In this example, you use the same term for one entity all the time, and you avoid unnecessary exaggerations (i.e., you substitute "remains a mystery" for "remains unknown"). 
 
