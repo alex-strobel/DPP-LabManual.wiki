@@ -11,6 +11,6 @@ Speaking of affiliations, the second- and third-most common affiliation apart fr
 - German: Professur Differentielle und Persönlichkeitspsychologie, Fakultät Psychologie, Technische Universität Dresden
 - English: Chair of Differential and Personality Psychology, Faculty of Psychology, Technische Universität Dresden
 
-No "Lehrstuhl", no "Professur für ...", and while "Differential and Personality Psychology" isn't the correct translation, I merited from my predecessor and was too lazy to have change it (to Chair of Personality and Individual Differences", which would be more appropriate. 
+No "Lehrstuhl", no "Professur für ...", and while "Differential and Personality Psychology" isn't the correct translation, I merited from my predecessor and was too lazy to have change it (to Chair of Personality and Individual Differences", which would be more appropriate). 
 
 ... tbc
