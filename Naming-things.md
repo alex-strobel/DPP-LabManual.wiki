@@ -6,8 +6,11 @@ Properly naming things is sometimes essential. This is most important for scient
 
 At TU Dresden, most institutions insist on having their names not translated to English. There is no such thing as a *Dresden University of Technology* or a *Technical University Dresden*. There is only the *Technische Universität Dresden* or *TU Dresden* for short. These two terms are the only acceptable for usage in, e.g., affiliations. This is simply because if you want to retrieve statistics on TU Dresden's performance, e.g., in terms of citations, but also in terms of mentions in the media or so on, it is extremely annoying to search for all the terms that some researchers at TU Dresden thought would be the appropriate English translation of our institution. 
 
-Speaking of affiliations, the second- and third-most common affiliation apart from TU Dresden will be our chair and faculty. In German, it is
+Speaking of affiliations, the second- and third-most common affiliation apart from TU Dresden will be our chair and faculty. It is read like this:
 
-- Professur Differentielle und Persönlichkeitspsychologie, Fakultät Psychology, Technische Universität Dresden
+- German: Professur Differentielle und Persönlichkeitspsychologie, Fakultät Psychologie, Technische Universität Dresden
+- English: Chair of Differential and Personality Psychology, Faculty of Psychology, Technische Universität Dresden
+
+No "Lehrstuhl", no "Professur für ...", and while "Differential and Personality Psychology" isn't the correct translation, I merited from my predecessor and was too lazy to have change it (to Chair of Personality and Individual Differences", which would be more appropriate. 
 
 ... tbc
