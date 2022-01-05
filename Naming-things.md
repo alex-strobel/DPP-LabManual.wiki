@@ -6,8 +6,8 @@ Properly naming things (and formatting them) is sometimes essential. This is mos
 
 In prose, using the same term all the time is regarded as something one should avoid. Yet, in science, terms are often defined which is why we avoid using synonyms for defined terms. Also, it can be confusing to read something like:
 
-> The NEO-FFI is a personality questionnaire with 60 items ... 
-> The BFI2 is an assessment instrument comprising 60 statements ...   
+> The NEO-FFI is a personality questionnaire with 60 items ...<br> 
+> The BFI2 is an assessment instrument comprising 60 statements ...<br>   
 > The EPQ-R is a general measure of personality consisting of 100 questions ...
 
 If you are no personality psychologist, you might assume that these are different kinds of measures having a different answering format. Therefore, we name them all *questionnaires* comprising a certain number of *items*. 
