@@ -4,19 +4,13 @@ Properly naming things (and formatting them) is sometimes essential. This is mos
 
 # Scientific terms
 
-In prose, using the same term all the time is regarded as something one should avoid. That is why in the popular media you read about Michael Schumacher (a person who holds seven wold championship titles in Formula 1 racing, has been born in Kerpen, Germany, and who after a severe skiing accident has been spared from the media at all) something like this:
+In prose, using the same term all the time is regarded as something one should avoid. Yet, in science, terms are often defined which is why we avoid using synonyms for defined terms. Also, it can be confusing to read something like:
 
-> Michael Schumacher won seven wold championship titles in Formula 1 racing. The Kerpener then faced a severe skiing accident in 2013. The fate of the former Formula 1 champion remains a mystery since then.   
+> The NEO-FFI is a personality questionnaire with 60 items ... 
+> The BFI2 is an assessment instrument comprising 60 statements ...   
+> The EPQ-R is a general measure of personality consisting of 100 questions ...
 
-In scientific "prose" you would instead write:
-
-> Michael Schumacher won seven wold championship titles in Formula 1 racing. Michael Schumacher faced a severe skiing accident in 2013. The fate of Michael Schumacher remains unknown since then.   
-
-In this example, you use the same term for one entity all the time, and you avoid unnecessary exaggerations (i.e., you substitute "remains a mystery" for "remains unknown"). 
-
-...
-
-tbc
+If you are no personality psychologist, you might assume that these are different kinds of measures having a different answering format. Therefore, we name them all *questionnaires* comprising a certain number of *items*. 
 
 # Institutions
 
@@ -31,7 +25,7 @@ No "Professur für ..." in German, and while "Differential and Personality Psych
 
 There are other institutions at TU Dresden you might want to name and abbreviate in a document written in English. Here are some examples how to do so (and you can get the preferred English translation of any other TU Dresden facility by accessing their main webpage in English language):
 
-- Zentrum für Hochleistungsrechnen und Informationsdienste (ZIH) is translated into Center for Information Services and High Performance  Computing (ZIH)
+- Zentrum für Hochleistungsrechnen und Informationsdienste (ZIH) &rarr; Center for Information Services and High Performance  Computing (ZIH)
 - Kontaktstelle Frschungsdaten ...
 - SLUB ...
 - Graduiertenakademie ...
