@@ -6,13 +6,11 @@ Properly naming things (and formatting them) is sometimes essential. This is mos
 
 In prose, using the same term all the time is regarded as something one should avoid. Yet, in science, terms are often defined which is why we avoid using synonyms for defined terms. Also, it can be confusing to read something like:
 
-> The NEO-FFI is a personality questionnaire with 60 items ...<br> 
-> The BFI2 is an assessment instrument comprising 60 statements ...<br> 
-> The EPQ-R is a general measure of personality consisting of 100 questions ...
+> The NEO-FFI is a personality questionnaire with 60 items ... 
+> The BFI2 is an assessment instrument comprising 60 statements ...   
+> The STAI-T is an aj...
 
-If you are no personality psychologist, you might assume that these are different kinds of measures having a different answering format. Therefore, we name them all *questionnaires* comprising a certain number of *items*. 
-
-...
+If you are no personality psychologist, you 
 
 # Institutions
 
@@ -23,24 +21,14 @@ Speaking of affiliations, the second- and third-most common affiliation apart fr
 - German: Professur Differentielle und Persönlichkeitspsychologie, Fakultät Psychologie, Technische Universität Dresden
 - English: Chair of Differential and Personality Psychology, Faculty of Psychology, Technische Universität Dresden
 
-Please note: it is not "Professur für ...". Especially not a "Lehrstuhl für"! Although there are [several meanings attached to this term](https://de.wikipedia.org/wiki/Lehrstuhl), it often refers to a professor (usually of the W3 salary level) who is somehow superordinate to other professors (usually of the W2 salary level) in terms of having to decide on how to spend money or to allocate resources and having cushioned chairs at the Faculty Board meeting while the W2 professors have not. We at TU Dresden have nothing like this (especially no cushioned chairs, neither for W3 nor for W2). Also, there is no rationally or otherwise justifiable reason why we still have this differentiation into W2 and W3 professorships, so we should not continue to use terms that are fit to keep the old days alive. 
+No "Professur für ..." in German, and while "Differential and Personality Psychology" in English does not seem the correct translation, I herited from my predecessor and was too lazy to have it changed (to "Chair of Personality and Individual Differences", which IMHO would be more appropriate). Especially no "Lehrstuhl für"! Although there are [several meanings attached to this term](https://de.wikipedia.org/wiki/Lehrstuhl), it often refers to a professor (usually of the W3 salary level) who is somehow superordinate to other professors (usually of the W2 salary level) in terms of having to decide on how to spend money or to allocate resources and having cushioned chairs at the Faculty Board meeting while the W2 professors have not. We at TU Dresden have nothing like this (especially no cushioned chairs, neither for W3 nor for W2). Also, there is no rationally or otherwise justifiable reason why we still have this differentiation into W2 and W3 professorships, so we should not continue to use terms that are fit to keep the old days alive. 
 
 There are other institutions at TU Dresden you might want to name and abbreviate in a document written in English. Here are some examples how to do so (and you can get the preferred English translation of any other TU Dresden facility by accessing their main webpage in English language):
 
-| German name | German abbreviation | English name | English abbreviation |
-| :--- | :---: | :--- | :---: | 
-| Zentrum für Hochleistungsrechnen und Informationsdienste | ZIH | Center for Information Services and High Performance Computing | ZIH |
-| Sächsische Landesbibliothek – Staats- und Universitätsbibliothek | SLUB | Saxon State and University Library Dresden | SLUB |
-| Graduiertenakademie | GA | Graduaty Academy | GA |
-| Kontaktstelle Forschungsdaten | - | Service Center Research Data | - | 
-| Zentrum für Weiterbildung | ZfW | Center for Continuing Education | - |
+- Zentrum für Hochleistungsrechnen und Informationsdienste (ZIH) is translated into Center for Information Services and High Performance  Computing (ZIH)
+- Kontaktstelle Frschungsdaten ...
+- SLUB ...
+- Graduiertenakademie ...
+- Zentrum für Weiterbildung ...
 
-...
-
-# Files
-
-...
-
-# Variables
-
-...
+... tbc
