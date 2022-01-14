@@ -14,5 +14,5 @@ Consequently, during the summer semester 2022, more participants can be recruite
 Over time, we want to collect data of many participants with you, including and swapping out the additional measures, such as subjective effort during emotion regulation, peripheral physiology, or even measure the same participants longitudinally.
 As a result, future students will be able to analyze bigger data sets, making their conclusions more reliable than the usual N=20 participant thesis studies.
 
-If you are interested in writing your thesis about (a part of) this project, please contact Anne Gärtner (anne_gaertner@☺tu-dresden.de) or Christoph Scheffel (christoph_scheffel@tu-dresden.de).
+If you are interested in writing your thesis about (a part of) this project, please contact Anne Gärtner (anne_gaertner@tu-dresden.de) or Christoph Scheffel (christoph_scheffel@tu-dresden.de).
 Please be aware that it is still possible that we decline your request, as there are over a dozen students on our waiting list.
