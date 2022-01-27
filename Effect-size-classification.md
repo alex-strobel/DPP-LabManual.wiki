@@ -1,0 +1,1 @@
+At AG.DPP, the effect sizes of interest are most often correlations *r*, less often explained variance &eta;^2^ . Cohen (1980) suggested 
