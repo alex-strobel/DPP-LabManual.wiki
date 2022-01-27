@@ -1,4 +1,4 @@
-At AG.DPP, the effect sizes of interest are most often correlations *r*, sometimes also explained variance (partial) &eta;<sup>2</sup>, and even less often Cohen's *d*. To classify effect sizes, researchers often refer to Cohen's guidelines given in Cohen (1988). This has been criticised in recent years, and efforts have been made to provide empirically informed classification schemes, mainly based on the percentiles of correlations (and in some instances also Cohen's *d*) that can be found in meta-analyses in subdisciplines of psychology. Table 1 lists a number of such studies. Given this evidence, we at AG.DPP use the thresholds **.10**, **.20**, and **.30** to classify correlations as **small**, **medium**, and **large**, and cite Gignac and Szodorai (2016) as reference.
+At AG.DPP, the effect sizes of interest are most often correlations *r*, sometimes also explained variance (partial) &eta;<sup>2</sup>, and even less often Cohen's *d*. To classify effect sizes, researchers often refer to Cohen's guidelines given in Cohen (1988). This has been criticised in recent years, and efforts have been made to provide empirically informed classification schemes, mainly based on the percentiles of correlations (and in some instances also Cohen's *d*) that can be found in meta-analyses in subdisciplines of psychology. Table 1 provides a (non-exhaustive) list of such studies. 
 
 **Table 1.** Classification of correlations according to different sources
 
@@ -12,6 +12,10 @@ At AG.DPP, the effect sizes of interest are most often correlations *r*, sometim
 | Funder & Ozer (2019) | general | integrative | .10 | .20 | .30 |
 | Lovakov & Agadullina (2021) | social psychology | empirical | .12 | .24 | .41 |
 | Feng et al. (2021) | imaging | empirical | .13 | .29 | .48 |
+
+The study by Feng et al. (2021) deserves particular mention. Examining 821 effect sizes from 120 imaging studies that investigated correlations between brain activation and affective symptoms, they observed the 25th, 50th, and 75th quantiles of the correlations being .13, .29, and .48 (see Table 1). When significant effects were contrasted with insignificant ones, the respective correlations were .37, .47, and .61 for significant results as compared to .07, .15, and .24 for insignificant results. This shows quite nicely that in fields with notoriously small sample sizes (e.g., *N* ~ 20-30 for imaging studies, Szucs & Ioannidis, 2017), effect sizes appear to be larger than in fields with larger sample sizes (e.g., *N* ~ 100 for social and personality psychology, Fraley & Vazire, 2014), which may simply reflect publication bias, as the figures from the insignificant (yet in this case at least published) effects in Feng et al. (2021) nicely illustrate.
+
+  
 
 **References**
 
