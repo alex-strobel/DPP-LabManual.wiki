@@ -7,7 +7,7 @@ Properly naming things is sometimes essential. This is most important for scient
 In prose, using the same term all the time is regarded as something one should avoid. Yet, in science, terms are often defined which is why we avoid using synonyms for defined terms. Also, it can be confusing to read something like:
 
 > The NEO-FFI is a personality questionnaire with 60 items ...<br>
-> The BFI2 is an assessment instrument comprising 60 statements ...<br>   
+> The BFI2 is an assessment instrument comprising 60 statements ...  
 > The PANAS is a list of 24 adjectives that can be used to describe ...
 
 If you are no personality psychologist, you might wonder if these are different types of assessment instruments containing different types of measurements. So we always refer to questionnaires as questionnaires and to items as items.
