@@ -1,6 +1,4 @@
-At AG.DPP, the effect sizes of interest are most often correlations *r*, sometimes also explained variance (partial) &eta;<sup>2</sup>, and even less often Cohen's *d*. To classify effect sizes, researchers often refer to Cohen's guidelines given in Cohen (1988):
-
-> Cohen, J. (1988). *Statistical power analysis for the behavioral sciences* (2nd ed.). Hillside, NJ: Lawrence Erlbaum Associates. 
+At AG.DPP, the effect sizes of interest are most often correlations *r*, sometimes also explained variance (partial) &eta;<sup>2</sup>, and even less often Cohen's *d*. To classify effect sizes, researchers often refer to Cohen's guidelines given in Cohen (1988). This has been criticised in recent years, and efforts have been made to provide empirically informed classification schemes, mainly based on the percentiles of correlations (and in some instances also Cohen's *d*) that can be found in meta-analyses in subdisciplines of psychology. Table 1 lists a number of such studies. Given this evidence, we at AG.DPP use the thresholds **.10**, **.20**, and **.30** to classify correlations as **small**, **medium**, and **large**, and cite Gignac and Szodorai (2016) as reference.
 
 **Table 1.** Classification of correlations according to different sources
 
@@ -14,6 +12,8 @@ At AG.DPP, the effect sizes of interest are most often correlations *r*, sometim
 | Funder & Ozer (2019) | general | integrative | .10 | .20 | .30 |
 | Lovakov & Agadullina (2021) | social psychology | empirical | .12 | .24 | .41 |
 
-So, given the evidence provided in Table 1, we at AG.DPP use the thresholds **.10**, **.20**, and **.30** to classify correlations as **small**, **medium**, and **large**, and cite Gignac and Szodorai (2016) as reference:
+**References**
 
+> Cohen, J. (1988). *Statistical power analysis for the behavioral sciences* (2nd ed.). Hillside, NJ: Lawrence Erlbaum Associates.<br>
 > Gignac, G. E., & Szodorai, E. T. (2016). Effect size guidelines for individual differences researchers. *Personality and Individual Differences, 102*, 74–78.
+> ...
