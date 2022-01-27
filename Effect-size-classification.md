@@ -37,4 +37,4 @@ Expressed in terms of Cohen's *d* and explained variance, these figures would ro
 - Gignac, G. E., & Szodorai, E. T. (2016). Effect size guidelines for individual differences researchers. *Personality and Individual Differences, 102*, 74–78. https://doi.org/10.1016/j.paid.2016.06.069
 - Hemphill, J. F. (2003). Interpreting the magnitudes of correlation coefficients. *American Psychologist, 58*(1), 78–79. https://doi.org/10.1037/0003-066X.58.1.78
 - Lovakov, A. & Agadullina, E. R. (2021). Empirically derived guidelines for effect size interpretation in social psychology. *European Journal of Social Psychology, 51*, 485–504. https://doi.org/10.1002/ejsp.2752
-- Szucz ...
+- Szucz, D. & Ioannidis, J. P. A. (2017). Sample size evolution in neuroimaging research: An evaluation of highly-cited studies (1990–2012) and of latest practices (2017–2018) in high-impact journals. *NeuroImage, 221*, 117164. https://doi.org/10.1016/j.neuroimage.2020.117164
