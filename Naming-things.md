@@ -1,22 +1,24 @@
 # Introduction
 
-Properly naming things (and formatting them) is sometimes essential. This is most important for scientific terms, where we often encounter the so-called [jingle-jangle fallacies](https://en.wikipedia.org/wiki/Jingle-jangle_fallacies), but is also an issue when it comes to institutions or files, to mention only two of the most dissimilar things to name. Here, it is outlined how we at AG.DPP and at TU Dresden name things.
+Properly naming things is sometimes essential. This is most important for scientific terms, where we often encounter the so-called [jingle-jangle fallacies](https://en.wikipedia.org/wiki/Jingle-jangle_fallacies), but is also an issue when it comes to institutions or files, to mention only two of the most dissimilar things to name. Here, it is exemplarily outlined how we at AG.DPP at TU Dresden name things.
 
 # Scientific terms
 
 In prose, using the same term all the time is regarded as something one should avoid. Yet, in science, terms are often defined which is why we avoid using synonyms for defined terms. Also, it can be confusing to read something like:
 
-> The NEO-FFI is a personality questionnaire with 60 items ... 
-> The BFI2 is an assessment instrument comprising 60 statements ...   
-> The STAI-T is an aj...
+> The NEO-FFI is a personality questionnaire with 60 items ...<br>
+> The BFI2 is an assessment instrument comprising 60 statements ...<br>   
+> The PANAS is a list of 24 adjectives that can be used to describe ...
 
-If you are no personality psychologist, you 
+If you are no personality psychologist, you might wonder if these are different types of assessment instruments containing different types of measurements. So we always refer to questionnaires as questionnaires and to items as items.
+
+...
 
 # Institutions
 
 At TU Dresden, most institutions insist on having their names not translated into English. There is no such thing as a *Dresden University of Technology* or a *Technical University Dresden*. There is only the *Technische Universität Dresden* or *TU Dresden* for short. These two terms are the only acceptable for usage in, e.g., affiliations. This is simply because if you want to retrieve statistics on TU Dresden's performance, e.g., in terms of citations, but also in terms of mentions in the media or so on, it is extremely annoying to search for all the terms that some researchers at TU Dresden thought would be the appropriate English translation of our institution. 
 
-Speaking of affiliations, the second- and third-most common affiliation apart from TU Dresden will be our chair and faculty. It is stated like this:
+Speaking of affiliations, the second- and third-most common affiliation apart from TU Dresden will be our chair and faculty. It is given like this:
 
 - German: Professur Differentielle und Persönlichkeitspsychologie, Fakultät Psychologie, Technische Universität Dresden
 - English: Chair of Differential and Personality Psychology, Faculty of Psychology, Technische Universität Dresden
@@ -26,7 +28,7 @@ No "Professur für ..." in German, and while "Differential and Personality Psych
 There are other institutions at TU Dresden you might want to name and abbreviate in a document written in English. Here are some examples how to do so (and you can get the preferred English translation of any other TU Dresden facility by accessing their main webpage in English language):
 
 - Zentrum für Hochleistungsrechnen und Informationsdienste (ZIH) is translated into Center for Information Services and High Performance  Computing (ZIH)
-- Kontaktstelle Frschungsdaten ...
+- Kontaktstelle Forschungsdaten ...
 - SLUB ...
 - Graduiertenakademie ...
 - Zentrum für Weiterbildung ...
