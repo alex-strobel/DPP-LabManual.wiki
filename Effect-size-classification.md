@@ -11,6 +11,7 @@ At AG.DPP, the effect sizes of interest are most often correlations *r*, sometim
 | Brydges (2019) | gerontology | empirical | .12 | .20 | .32 |
 | Funder & Ozer (2019) | general | integrative | .10 | .20 | .30 |
 | Lovakov & Agadullina (2021) | social psychology | empirical | .12 | .24 | .41 |
+| Feng et al. (2021) | imaging | empirical | .13 | .29 | .48 |
 
 **References**
 
