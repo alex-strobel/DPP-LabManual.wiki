@@ -41,7 +41,7 @@ n_needed = matrix(n_needed, ncol = 3, dimnames = list(ps, rs))
 |  90%  | 1046  |  258  |  112  | 
 |  95%  | 1293  |  319  |  138  |
 
-Expressed in terms of Cohen's *d* and explained variance, these figures would roughly translate into a *d* of .2, .4, and .6 and an explained variance (but not necessarily a partial &eta;<sup>2</sup>) of .01, .04, and .09.
+Expressed in terms of Cohen's *d* and explained variance, these figures would roughly translate into a *d* of .20, .40, and .60 and an explained variance (but not necessarily a partial &eta;<sup>2</sup>) of .01, .04, and .09.
 
 **References**
 
