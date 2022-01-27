@@ -15,7 +15,7 @@ At AG.DPP, the effect sizes of interest are most often correlations *r*, sometim
 
 The study by Feng et al. (2021) deserves particular mention. Examining 821 effect sizes from 120 imaging studies that investigated correlations between brain activation and affective symptoms, they observed the 25th, 50th, and 75th quantiles of the correlations being .13, .29, and .48 (see Table 1). When significant effects were contrasted with insignificant ones, the respective correlations were .37, .47, and .61 for significant results as compared to .07, .15, and .24 for insignificant results. This shows quite nicely that in fields with notoriously small sample sizes (e.g., *N* ~ 20-30 for imaging studies, Szucs & Ioannidis, 2017), effect sizes appear to be larger than in fields with larger sample sizes (e.g., *N* ~ 100 for social and personality psychology, Fraley & Vazire, 2014), which may simply reflect publication bias, as the figures from the insignificant (yet in this case at least published) effects in Feng et al. (2021) nicely illustrate.
 
-Given this evidence, we at AG.DPP use the thresholds .10, .20, and .30 to classify correlations as small, medium, and large, and cite Gignac and Szodorai (2016) as reference because they derive their classification from studies from individual differences research. Table 2 gives the sample sizes needed to detect effects of this size with 80%, 90%, and 95% power (analyses done with the [`pwr` package](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr) and the code given below).
+Given this evidence, we at AG.DPP use the thresholds **.10**, **.20**, and **.30** to classify correlations as **small**, **medium**, and **large**, and cite Gignac and Szodorai (2016) as reference because they derive their classification from studies from individual differences research. Table 2 gives the sample sizes needed to detect correlations of this size with 80%, 90%, and 95% power (analyses done with the [`pwr` package](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr) and the code given below).
 
 ```
 library(pwr)
@@ -41,7 +41,7 @@ n_needed = matrix(n_needed, ncol = 3, dimnames = list(ps, rs))
 |  90%  | 1046  |  258  |  112  | 
 |  95%  | 1293  |  319  |  138  |
 
-
+Expressed in terms of Cohen's *d* and explained variance, these figures would roughly translate into a *d* of .2, .4, and .6 and an explained variance (but not necessarily a partial &eta;<sup>2</sup>) of .01, .04, and .09.
 
 **References**
 
