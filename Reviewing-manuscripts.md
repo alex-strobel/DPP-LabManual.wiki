@@ -18,7 +18,7 @@ An example for a rather negative evaluation:
 
 > While the research project described in this manuscript set out to answer why ..., in my opinion, the authors did not convincingly provide evidence for their claim.
 
-As regards tone: We always are polite! Even if we think that the manuscript and/or the study performed is rubbish, we consider that the authors put some or even _a lot of_ effort in this study. Perhaps they didn't know better, perhaps they were forced to perform poor research for one reason or another, perhaps they hadn't the resources to run the study as it should have been run and so on. We also consider what we would think and feel if we would get the review we are about to write.  
+As regards tone: We are always polite! Even if we think that the manuscript and/or the study performed is rubbish, we consider that the authors put some or even _a lot of_ effort in this study. Perhaps they didn't know better, perhaps they were forced to perform poor research for one reason or another, perhaps they hadn't the resources to run the study as it should have been run and so on. We also consider what we would think and feel if we would get the review we are about to write.  
       
 After our general evaluation of the merits and perhaps shortcomings of the manuscript, we list the issues we have with the manuscript and number them consecutively, i.e., we add our *Open Science statements* (see below) if necessary as points 1 and 2, then list *major issues* (i.e., issues that we think *must* be addressed by the authors) as, e.g., 3. to 6., followed by *minor issues* (i.e., issues that *should* be addressed) listed as 7. to 12. This will make it much easier for the authors to address our comments .    
 
