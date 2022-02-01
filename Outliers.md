@@ -4,7 +4,7 @@ We will often have to deal with data sets that contain participants that in some
 
 # Outliers vs. extreme values
 
-Because we cannot know whether values that are more extreme than that of others in our sample come from individuals of the same or a different population as that we intended to examine, we – for the time being until we know better - will not distinguish between outliers and extreme values. We will simply call all extreme values *outliers*.
+Because we cannot know whether values that are more extreme than that of others in our sample come from individuals of the same or a different population, we – for the time being until we know better - will not distinguish between outliers and extreme values. We will simply call all extreme values *outliers*.
 
 # A priori definition 
 
@@ -12,4 +12,4 @@ Ideally, we have some means to define improbable values of some measurement as o
 
 The upper bound of improbable values, at least for RT-based research, is easier to define. Most of the time, we will have some response deadline, e.g., 1000 ms. In this case, all responses made after 999 ms will be recorded as outliers. This approach is also not undisputed because we may have simply set our response deadline too tightly. Still, as is was predefined, we cannot fall back to some other criterion (and therefore should not record any RT later than the response deadline, so that we are not tempted to extend the deadline on empirical grounds, except for pilot studies).
 
-      
+In questionnaire- or test-based research, there are no such a priori upper and lower bounds. For tests, we could maybe assume that, e.g.,  a standardized IQ score of < 70 (i.e., - 2 standard deviations below the mean) would be rather improbable given that we examined psychology students. But what about a standardized IQ score of  > 130 (i.e., + 2 standard deviations above the mean)? 
