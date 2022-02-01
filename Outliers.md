@@ -23,10 +23,12 @@ In such cases, we may want to refer to some deviation measures that inform us wh
 We exclude them based on Mahalanobis distances. What exactly that means will most certainly be subject of another wiki entry, but for now, it is safe to say that this is the most appropriate way of excluding multivariate outliers (reference missing). The following function will help to do so:
 
 ```
-outliers <- function(df,threshold=.001) {
-  m=psych::mardia(df,plot=FALSE)
-  p=1-pchisq(m$d^2,df=ncol(df))
-  o=which(p<threshold)
-  return(list(mardia=m,D.square=m$d^2,p.values=p,outliers=o))
+outliers <- function(df, threshold = .001) {
+  m = psych::mardia(df, plot = FALSE)
+  p = 1 - pchisq(m$d^2, df = ncol(df))
+  o = which(p < threshold)
+  return(list(mardia = m, D.square = m$d^2, p.values = p, outliers = o))
 }
 ```
+
+This - not only poorly, but not at all documented - function first calculates the Mahalanobis distances (`m`), then – for the squared distances `m$d^2` calculates p-values  (`p`) based on a &chi;<sup>2</sup>-distribution with as many degrees of freedom as there are variables under study (`ncol(df)*) and compares them against a given threshold, which is per default &alpha; = .001, which means a rather stringent criterion to exclude outliers (given in vector `o`). The function returns One may want to use more liberal thresholds such as &alpha; = .01 or &alpha; = .05, which results in more "outliers" to be identified as such, but then you may loose a considerable number of participants. In any case, define your threshold for outlier exclusion in advance. Or do not even exclude outliers at all, because given the degrees of freedom you have to do so and all the other imponderables outlined above, doing so may by a source of bias.      
