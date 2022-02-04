@@ -56,7 +56,7 @@ My advice would be to *always use robust statistics*. In my point of view, there
 
 # Take-home message
 
-In your data, there will most likely some participants that will qualify to count as outliers, making your statistical approach less valid. You can remove them, but because 
+In your data, there will most likely be some participants that will qualify to count as outliers for one reason or another, making it likely that your statistical approach is less valid. You can remove them based on criteria outlined above, but because 
 
 1. you often cannot not know whether they are real outliers or just extreme cases, 
 2. often there are not objective criteria to define cases as outliers, and 
