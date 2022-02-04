@@ -62,4 +62,4 @@ In your data, there will most likely be some participants that will qualify to c
 2. often there are not objective criteria to define cases as outliers, and 
 3. you can always use robust statistics that ameliorate possible distortions due to outliers
 
-it is suggested here to do not exclude them unless it is clear that their values of some variables are improbable (see the above example for age) or they seem not trustworthy otherwise (such as gender = "Boba Fett").
+it is suggested here to *not exclude* them unless it is clear that their values of some variables are improbable (see the above example for age) or they seem not trustworthy otherwise (such as gender = "Boba Fett").
