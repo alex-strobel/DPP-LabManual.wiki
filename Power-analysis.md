@@ -1,6 +1,6 @@
 # Introduction
 
-At AG.DPP, it is most of the time mandatory that you perform power calculations in any study that leaves the lab. Ideally, we use such analyses to determine sample size *a priori*. Sometimes, however, we have to rely in convenience samples and can calculate power only *post hoc*. Both approaches are appropriate, but must be named as such. In the former case, we would state in our manuscript:
+At AG.DPP, it is mandatory that you perform power calculations (or at least elaborate on power considerations) in any study that leaves the lab. Ideally, we use such analyses to determine sample size *a priori*. Sometimes, however, we have to rely in convenience samples and can calculate power only *post hoc*. Both approaches are appropriate, but must be named as such. In the former case, we would state in our manuscript:
 
 > Sample size was determined *a priori* based on a meta-analytically derived effect size for the effect of interest of *r* = .28. With a power of 1-&beta; = .80 and an &alpha; = .05, the required sample size was *N* = 97 as determined using the R package [`pwr`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr).
 
