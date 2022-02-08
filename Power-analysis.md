@@ -6,7 +6,7 @@ At AG.DPP, it is mandatory that you perform power calculations (or at least elab
 
 In the later case, we would write something like:
 
-> For our online survey, we set out to collect as many participants as possible within a time window of one month. We eventually had complete datasets of *N* = 348 participants. WIth this sample size, we were able to detect correlations of *r* ≥ .15 at a power of 1-&beta; = .80 and an &alpha; = .05 (two-tailed).  
+> For our online survey, we set out to collect as many participants as possible within a time window of one month. We eventually had complete datasets of *N* = 348 participants. With this sample size, we were able to detect correlations of *r* ≥ .15 at a power of 1-&beta; = .80 and an &alpha; = .05 (two-tailed) as determined using the R package [`pwr`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr).  
 
 # Effect size estimation
 
