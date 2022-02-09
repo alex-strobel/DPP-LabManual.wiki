@@ -59,7 +59,7 @@ My advice would be to *always use robust statistics*. In my point of view, there
 In your data, there will most likely be some participants that will qualify to count as outliers for one reason or another, making it likely that your statistical approach is less valid. You can remove them based on criteria outlined above, but because 
 
 1. you often cannot know whether they are real outliers or just extreme cases, 
-2. often there are not objective criteria to define cases as outliers, and 
+2. often there are no objective criteria to define cases as outliers, and 
 3. you can always use robust statistics that ameliorate possible distortions due to outliers
 
 it is suggested here to *not exclude* them unless it is clear that their values of some variables are improbable (see the above example for age) or they seem not trustworthy otherwise (such as gender = "Boba Fett").
