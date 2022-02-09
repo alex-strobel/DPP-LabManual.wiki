@@ -10,6 +10,6 @@ And if it is a recipe, we better copy it to our Discord channel (and do not forg
 
 Please also attribute your Wiki entry to you by inserting at the beginning of an entry, e.g.,
 
-[Alexander Strobel](mailto:alexander Strobel@tu-dresden.de) <br)
+[Alexander Strobel](mailto:alexander.strobel@tu-dresden.de)<br>
 Faculty of Psychology, TU Dresden
 
