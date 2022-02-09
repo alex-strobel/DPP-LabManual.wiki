@@ -41,11 +41,11 @@ There seem to be three commonly accepted approaches to run a power analysis for 
 2. MacCallum, Browne and Sugawara (1996)
 3. Muthén and Muthén (2002)
  
-The third approach involves Monte Carlo simulations, which sounds too fancy for our mainly rather plain purposes, so we discard this method for now (but see [Muthén & Muhten, 2002](http://www.statmodel.com/bmuthen/ED231e/RelatedArticles/Article_097.pdf))
+The third approach involves Monte Carlo simulations, which sounds too fancy for our mainly rather plain purposes, so we discard this method for now (but see [Muthén & Muthén, 2002](http://www.statmodel.com/bmuthen/ED231e/RelatedArticles/Article_097.pdf))
 
 The first approach ...
 
-That is why we usually should go for the second approach suggested by MacCallum et al. (1996). The nice thing is that there is an R package that implements the MacCallum et al. approach, and even better: one of the authors of this package is Edgar Erdfelder, who also contributed to G*Power. So we can be quite confident that this package will do its job properly. 
+That is why we usually should go for the second approach suggested by MacCallum et al. (1996). The nice thing is that there is an R package called `semPower` that implements the MacCallum et al. approach, and even better: one of the authors of this package is Edgar Erdfelder, who also contributed to G*Power. So we can be quite confident that this package will do its job properly. The main idea behind this approach is that ... 
  
 # Concluding remark
 
