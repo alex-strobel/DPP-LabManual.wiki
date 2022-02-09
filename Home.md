@@ -13,3 +13,12 @@ Please also attribute your Wiki entry to you by inserting at the beginning of an
 [Alexander Strobel](mailto:alexander.strobel@tu-dresden.de)<br>
 Faculty of Psychology, TU Dresden
 
+And if you make a major edit to a Wiki entry, attribute yourself too by stating below the original author, e.g.:
+
+Revised by:<br>
+[Josephine Zerna](josephine.zerna@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+
+ 
+
