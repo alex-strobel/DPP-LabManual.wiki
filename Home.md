@@ -6,3 +6,10 @@ If it is more complicated, we add a *Manual* or *Routines* page.
 If it is even more complicated, we create a separate project and link it to this one.
 And if it is a recipe, we better copy it to our Discord channel (and do not forget to add a [matching GIF](https://tenor.com/view/the-crazy-gorilla-comedy-channel-comedian-univision-creator-network-its-a-family-recipe-gif-13770130)).
 
+---
+
+Please also attribute your Wiki entry to you by inserting at the beginning of an entry, e.g.,
+
+[Alexander Strobel](mailto:alexander Strobel@tu-dresden.de) <br)
+Faculty of Psychology, TU Dresden
+
