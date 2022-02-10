@@ -1,5 +1,5 @@
-Alexander Strobel 
-Faculty of Psychology
+[Alexander Strobel](mailto:alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
 
 # Introduction
 
@@ -21,7 +21,6 @@ If you have no idea what effect size to expect, Cohen‘s classification most li
 
 The software used for power analysis makes no difference. Yet, [G\*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower) is more powerful than other software such as jamovi or the [R package `pwr`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr) under R. If there is no power analysis software for your specific effect size, run simulations.
 
-
 # Power analysis for special analysis types
 
 As said, if there are no established routines for power analysis of your desired analysis routine, simulations may be the way to go. Yet, before we go at great lengths to program such simulations, we should always refer to the literature whether meanwhile there are published and perhaps even approved (by means of having been cites a lot) routines for the analysis type we want to apply. Such analysis routines include:
@@ -34,7 +33,7 @@ Approaches for these types of analyses are outlined below.
 
 ## Power for mediation analysis
 
-<!-- insert link -->
+...<!-- insert link -->
 
 ## Power for structural equation modeling 
 
@@ -44,9 +43,17 @@ There seem to be three commonly accepted approaches to run a power analysis for 
 2. MacCallum, Browne and Sugawara (1996)
 3. Muthén and Muthén (2002)
 
-In first approach, you compare two models 
+In first approach, you compare two models ...
 
-The second approach, suggested by MacCallum et al. (1996), determines . The nice thing is that there is an R package called `semPower` that implements the MacCallum et al. approach, and even better: one of the authors of this package is Edgar Erdfelder, who also contributed to G*Power. So we can be quite confident that this package will do its job properly. The main idea behind this approach is that ... 
+The second approach, suggested by MacCallum et al. (1996), determines power based on the root mean square error of approximation (RMSEA). As far as I understand, this approach sets out to estimate the power to detect misspecification of your structural equation model. Basically, you state an RMSEA for the null hypothesis (H0) and another for the alternative hypothesis (H1). The MacCallum et al. paper is not very precise on what grounds you should choose the values for RMSEA<sub>H0</sub> and RMSEA<sub>H1</sub>. In one part if their paper, they compare an RMSEA of .05 vs. .08, in another part an RMSEA of .00 vs. .05. The nice thing is that there is an R package called `semPower` that implements the MacCallum et al. approach, and even better: one of the authors of this package is Morten Moshagen (you might not heard of him, though, but he is a professor *Psychological Research Methods* at Ulm University) and the other author is Edgar Erdfelder, who also contributed to G*Power. So we can be quite confident that this package will do its job properly. As compared to other packages you could employ to run a power analysis based on the MacCallum et al. (1996) approach, you do not have to specify RMSEA<sub>H0</sub>, but only RMSEA<sub>H1</sub>. RMSEA<sub>H0</sub> seems to be zero per default, just as suggested in another R package, `WebPower`. So the only question you have to deal with is what value to choose for RMSEA<sub>H1</sub>. I suggest to employ RMSEA<sub>H1</sub>=.06 for *a priori* power analysis, as this is the suggested cut-off value in Hu and Bettler (1999), and we usually refer to this paper when defining cut-off values to evaluate the fit of our structural equation models. For post hoc power analysis, you would of course use the RMSEA you achieved with your model. As an example for an *a priori sample* size determination, you would state:
+
+```
+required_n = semPower.aPriori(effect = .06, effect.measure = 'RMSEA', alpha = .05, power = .80, df = df)$requiredN
+```
+
+You see that you need to know the degrees of freedom of you model (i.e., argument `df`). There are most certainly ways of calculating them from a model specification, but I am not knowledgeable enough of doing so. Instead, I just specify a model for SEM (or regression or alike), create a matrix of random variables that occur in this model, and then fit the model using these random variables.   
+
+      
  
 The third approach involves Monte Carlo simulations, which sounds too fancy for our mainly rather plain purposes, so we discard this method for now (but see [Muthén & Muthén, 2002](http://www.statmodel.com/bmuthen/ED231e/RelatedArticles/Article_097.pdf))
 
