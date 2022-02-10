@@ -1,3 +1,6 @@
+Alexander Strobel 
+Faculty of Psychology
+
 # Introduction
 
 At AG.DPP, it is mandatory that you perform power calculations (or at least elaborate on power considerations) in any study that leaves the lab. Ideally, we use such analyses to determine sample size *a priori*. Sometimes, however, we have to rely on convenience samples and can calculate power only *post hoc*. Both approaches are appropriate, but must be named as such. In the former case, we would state in our manuscript:
@@ -40,13 +43,13 @@ There seem to be three commonly accepted approaches to run a power analysis for 
 1. Satorra and Saris (1985)
 2. MacCallum, Browne and Sugawara (1996)
 3. Muthén and Muthén (2002)
+
+In first approach, you compare two models 
+
+The second approach, suggested by MacCallum et al. (1996), determines . The nice thing is that there is an R package called `semPower` that implements the MacCallum et al. approach, and even better: one of the authors of this package is Edgar Erdfelder, who also contributed to G*Power. So we can be quite confident that this package will do its job properly. The main idea behind this approach is that ... 
  
 The third approach involves Monte Carlo simulations, which sounds too fancy for our mainly rather plain purposes, so we discard this method for now (but see [Muthén & Muthén, 2002](http://www.statmodel.com/bmuthen/ED231e/RelatedArticles/Article_097.pdf))
 
-The first approach ...
-
-That is why we usually should go for the second approach suggested by MacCallum et al. (1996). The nice thing is that there is an R package called `semPower` that implements the MacCallum et al. approach, and even better: one of the authors of this package is Edgar Erdfelder, who also contributed to G*Power. So we can be quite confident that this package will do its job properly. The main idea behind this approach is that ... 
- 
 # Concluding remark
 
 For details on power analysis, see the following presentation:
