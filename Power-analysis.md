@@ -45,7 +45,8 @@ There seem to be three commonly accepted approaches to run a power analysis for 
 
 
 ### Satorra and Saris (1985) 
-In first approach, you compare two models ...
+In first approach, you compare two models: one with a parameter of interest (e.g., a regression weight) set free (the preferred alternative model) and one with the respective parameter fixed to zero (the null model). 
+
 
 ### MacCallum, Browne and Sugawara (1996)
 
@@ -91,10 +92,7 @@ For details on power analysis, see the following presentation:
 
 MacCallum, R. C., Browne, M. W., & Sugawara, H. M. (1996). Power analysis and determination of sample size for covariance structure modeling. *Psychological Methods, 1*(2), 130–149. https://doi.org/10.1037/1082-989X.1.2.130
 
-Moshagen, M., & Erdfelder, E. (2016). A new strategy for testing structural equation models. *Structural Equation Modeling: A Multidisciplinary Journal, 23*(1), 54–60. https://doi.org/10.1080/10705511.2014.950896
+Muthén, L. K. & Muthén, B. O. (2002) How to Use a Monte Carlo study to decide on sample size and determine power. *Structural Equation Modeling: A Multidisciplinary Journal, 9*, 4, 599-620, https://doi.org/10.1207/S15328007SEM0904_8
 
-Muthén, L. K. & Muthén, B. O. (2002) How to use a Monte Carlo study to decide on sample size and determine power. *Structural Equation Modeling: A Multidisciplinary Journal, 9*(4), 599-620, https://doi.org/10.1207/S15328007SEM0904_8
-
-Satorra, A., & Saris, W. E. (1985). Power of the likelihood ratio test in covariance structure analysis. *Psychometrika, 50*(1), 83–90. https://doi.org/10.1007/BF02294150
 
    
