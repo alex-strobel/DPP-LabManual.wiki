@@ -5,3 +5,5 @@ More information can be found here: https://www.dgps.de/fachgruppen/fgbi/aktivit
 Goals of IGOR: https://www.dgps.de/fileadmin/user_upload/Fachgruppen/Biologische_Psychologie_und_Neuropsychologie/PDF/IGOR_Gruendungsversion_21012020.pdf
 
 Twitter: https://twitter.com/igor_dgps
+
+Slack Channel: igor-zentrale.slack.com
