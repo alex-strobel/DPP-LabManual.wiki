@@ -35,9 +35,33 @@ ceiling(pwr::pwr.r.test(r = .20, power = .80, sig.level = .05)$n)
 
 The rounding via `ceiling` is necessary because if the output tells you that you need an *N* = 181.25 to detect this effect, having only *N* = 181 participants would give you a power somewhat below .80. Therefore, we strive for at least *N* = 182, and ideally oversample by 10% to account for technical dropouts, missing values, and outliers (although it is another question [how to treat outliers](https://github.com/alex-strobel/DPP-LabManual/wiki/Outliers)). So, in this case, we would aim at an *N* ≥ 200.
 
-Or, having had only a limited time window to collect data for a 3 hours experimental study involving EEG or having run an online study, you may have managed to recruit *N* = 156 participants in the former or *N* = 567 participants in the latter case. In these cases, you would determine either the effect size you were able to detect with this sample size and a given level of &alpha; and 1-&beta or the achieved power given the observed effect size, your sample size and a given level of &alpha; 
+Or, having had only a limited time window to collect data for a 3 hours experimental study involving EEG, you may have managed to recruit *N* = 112 participants. Here, you would determine either the effect size you were able to detect with this sample size and a given level of &alpha; and 1-&beta; or the achieved power given the observed effect size (say *r* = .23), your sample size and a given level of &alpha; like this:
 
-    
+```
+# required effect size, given sample size
+pwr::pwr.r.test(n = 112, power = .80, sig.level = .05)$r)
+
+# achieved power, given effect size
+pwr::pwr.r.test(n = 112, r = .23, sig.level = .05)$power)
+```
+
+In the former case, you would write in the *Methods* part of your manuscript:
+
+> Given our sample size of *N* = 112, we had a power of 1-&beta; = .80 to detect correlations of *r* ≥ .26 at an &alpha; = .05 (two-tailed).
+
+In the latter case, you  would state in the *Discussion" part of your manuscript (in the *Limitations* section):
+
+> Yet, given our sample size of *N* = 112, we only achieved a power of 1-&beta; = .69 for the observed effect size of *r* = .23 at &alpha; = .05 (two-tailed). 
+
+Yet, if you preregistered the direction of the effect in question, i.e., a positive correlation, you may also calculate *post hoc* power using a one-tailed &alpha;-level via:
+
+```
+pwr::pwr.r.test(n = 112, r = .23, sig.level = .05, alternative = "greater")$power
+```
+
+In this case, you could write in your manuscript:
+
+> Given that we preregistered a directed hypothesis on the relationship between our variables of interest, we achieved a power of 1-&beta; = .79, given our sample size of *N* = 112 and an observed effect size of *r* = .23 at &alpha; = .05 (two-tailed). 
 
 # Power analysis for special analysis types
 
