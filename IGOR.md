@@ -7,3 +7,5 @@ Goals of IGOR: https://www.dgps.de/fileadmin/user_upload/Fachgruppen/Biologische
 Twitter: https://twitter.com/igor_dgps
 
 Slack Channel: igor-zentrale.slack.com
+
+OSF: https://osf.io/45c6f/
