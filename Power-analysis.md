@@ -93,7 +93,7 @@ MacCallum, R. C., Browne, M. W., & Sugawara, H. M. (1996). Power analysis and de
 
 Moshagen, M., & Erdfelder, E. (2016). A new strategy for testing structural equation models. *Structural Equation Modeling: A Multidisciplinary Journal, 23*(1), 54–60. https://doi.org/10.1080/10705511.2014.950896
 
-Muthén, L. K. & Muthén, B. O. (2002) How to Use a Monte Carlo study to decide on sample size and determine power. *Structural Equation Modeling: A Multidisciplinary Journal, 9*(4), 599-620, https://doi.org/10.1207/S15328007SEM0904_8
+Muthén, L. K. & Muthén, B. O. (2002) How to use a Monte Carlo study to decide on sample size and determine power. *Structural Equation Modeling: A Multidisciplinary Journal, 9*(4), 599-620, https://doi.org/10.1207/S15328007SEM0904_8
 
 Satorra, A., & Saris, W. E. (1985). Power of the likelihood ratio test in covariance structure analysis. *Psychometrika, 50*(1), 83–90. https://doi.org/10.1007/BF02294150
 
