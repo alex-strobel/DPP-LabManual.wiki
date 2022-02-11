@@ -45,8 +45,7 @@ There seem to be three commonly accepted approaches to run a power analysis for 
 
 
 ### Satorra and Saris (1985) 
-In first approach, you compare two models: one with a parameter of interest (e.g., a regression weight) set free (the preferred alternative model) and one with the respective parameter fixed to zero (the null model). 
-
+This approach is suitable for situations in which you are interested in a specific parameter. You compare two models: one with a parameter of interest (e.g., a regression weight) set free (the alternative model) vs. one with the respective parameter fixed to zero (the null model). Using, e.g., the function [`semTools::SSpower`](https://www.rdocumentation.org/packages/semTools/versions/0.5-5/topics/SSpower), you provide two models in `lavaan` syntax: the `powerModel` is the null model with the parameter of interest fixed to zero (or any other reasonable value) and the `popModel` with this parameter set free. I must admit that I do not really understand this method/function, so I will not go into further detail for now and will come to the suggested method for power calculation for SEM.  
 
 ### MacCallum, Browne and Sugawara (1996)
 
