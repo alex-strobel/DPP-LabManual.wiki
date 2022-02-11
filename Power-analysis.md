@@ -54,7 +54,11 @@ The second approach, suggested by MacCallum et al. (1996), determines power base
 As an example for an *a priori sample* size determination, you would state:
 
 ```
-required_n = semPower.aPriori(effect = .06, effect.measure = 'RMSEA', alpha = .05, power = .80, df = df)$requiredN
+required_n = semPower.aPriori(effect         = .06, 
+                              effect.measure = 'RMSEA',
+                              alpha          = .05, 
+                              power          = .80, 
+                              df             = df)$requiredN
 ```
 
 You see that you need to know the degrees of freedom of you model (i.e., argument `df`). You can calculate the degrees of freedom from the number of (co)variances in your data (i.e., the lower triangle and the diagonal of a covariances matrix) minus the number of estimated parameters in your model or simply specify your model using `lavaan` syntax and use the function `semPower.getDf(model)`.
@@ -62,10 +66,14 @@ You see that you need to know the degrees of freedom of you model (i.e., argumen
 As an example for a *post hoc* power calculation, you would use the *N* and the *df* of your fitted model. For a sample size of *N* = 321 and *df* = 24, *post hoc* power would be:
 
 ```
-posthoc_power = semPower.postHoc(effect = .06, effect.measure = 'RMSEA', alpha = .05, N = 321, df = 24)$power
+posthoc_power = semPower.postHoc(effect         = .06, 
+                                 effect.measure = 'RMSEA', 
+                                 alpha          = .05, 
+                                 N              = 321, 
+                                 df             = 24)$power
 ``` 
 
-The power here is 1-&beta; = .90 to detect misspecification of your model at RMSEA = .06 (our cut-off). If we entered our actually achieved RMSEA, say RMSEA = .04, we would have had a power of only 1-&beta; = .46 to detect such a low level of misspecification with this sample size and model *df*. 
+The power here is 1-&beta; = .90 to detect misspecification of your model at RMSEA = .06 (our cut-off). If we entered our actually achieved RMSEA, say RMSEA = .04, we would have had a power of only 1-&beta; = .46 to detect such a low level of misspecification with this sample size and model *df*. As a rule of thumb, the higher the *df*, the lower is the sample size needed to have adequate power to detect misspecification (see Tables 4 and 5 in MacCallum et al., 1996).   
 
 ### Muthén and Muthén (2002)
 
