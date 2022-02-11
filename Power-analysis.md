@@ -61,7 +61,11 @@ pwr::pwr.r.test(n = 112, r = .23, sig.level = .05, alternative = "greater")$powe
 
 In this case, you could write in your manuscript:
 
-> Given that we preregistered a directed hypothesis on the relationship between our variables of interest, we achieved a power of 1-&beta; = .79, given our sample size of *N* = 112 and an observed effect size of *r* = .23 at &alpha; = .05 (two-tailed). 
+> Given that we preregistered a directed hypothesis on the relationship between our variables of interest, we achieved a power of 1-&beta; = .79, given our sample size of *N* = 112 and an observed effect size of *r* = .23 at &alpha; = .05 (one-tailed). 
+
+Don't be afraid of one-sided tests! If you pre-specified the direction, this is not only perfectly fine, but the appropriate way to run the test. 
+
+Yet, often, your analysis type isn't as simple as a correlation or a *t*-test. You may want to run a repeated-measures ANOVA with within-between interactions. Then the `pwr` package may not be useful anymore, and G\*Power will ask many questions on assumptions you have (such as the correlation between the repeated measures and/or the amount of nonsphericity correction). Such cases are a toughie, so ask you're colleagues, one or another may have come across such a case and knows how to tackle the problem. Or rely on G\*Power's defaults, they are usually set quite reasonably.     
 
 # Power analysis for special analysis types
 
