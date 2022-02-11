@@ -10,7 +10,7 @@ The most often (and most often inappropriately) used method to correct for multi
 
 **&alpha;' = 0.05/*k***
 
-where *k* is the number of tests performed on the same hypothesis. This method is very conservative (i.e., tends to over-correct) because it requires that the test performed are independent from each other. In the case of the Neuroticism facets, this is clearly not the case, because they naturally correlate. So what correction would be more appropriate in this case? 
+where *k* is the number of tests performed on the same hypothesis. This method is very conservative (i.e., tends to over-correct) because it requires that the tests performed are independent from each other. In the case of the Neuroticism facets, this is clearly not the case, because they naturally correlate. So what correction would be more appropriate in this case? 
 
 ## Matrix spectral decomposition
 
