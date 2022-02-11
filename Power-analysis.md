@@ -107,7 +107,7 @@ required_n = semPower.aPriori(effect         = .06,
                               df             = df)$requiredN
 ```
 
-You see that you need to know the degrees of freedom of you model (i.e., argument `df`). You can calculate the degrees of freedom from the number of (co)variances in your data (i.e., the lower triangle and the diagonal of a covariances matrix) minus the number of estimated parameters in your model (you may want to read a valuable blog post by Fred Clavel on [the issue of the degrees of freedom in SEM](https://fredclavel.org/2014/05/03/disentangling-degrees-of-freedom-for-sem/)) or simply specify your model using `lavaan` syntax and use the function `semPower.getDf(model)`.
+You see that you need to know the degrees of freedom of you model (i.e., argument `df`). You can calculate the degrees of freedom from the number of (co)variances in your data (i.e., the lower triangle and the diagonal of a covariances matrix) minus the number of estimated parameters in your model (you may want to read a valuable blog post by Fred Clavel on [the issue of the degrees of freedom in SEM](https://fredclavel.org/2014/05/03/disentangling-degrees-of-freedom-for-sem/)) or simply specify your model using `lavaan` syntax and use the function `semPower.getDf(model)` to get the degrees of freedom of you model.
 
 As an example for a *post hoc* power calculation, you would use the *N* and the *df* of your fitted model. For a sample size of *N* = 321 and *df* = 24, *post hoc* power would be:
 
