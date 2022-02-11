@@ -48,6 +48,10 @@ This method aims to control the **F**alse **D**iscovery **R**ate. Similarly to t
 
 The `p.adjust` function of the base R *stats* package provides you with a number of common methods to correct for multiple testing. Unfortunately, the help-page of this function isn't helpful at all when it comes to understand how these methods work and how they differ. Yet, you might want to see this as a learning opportunity to find out by yourself ...
 
+## Correction for multiple testing if using confidence intervals
+
+More and more journals discourage the use of *p*-values and request the reporting of confidence intervals (CI), usually the 95% CI. If we need to correct for multiple testing, the only way to to so is to adjust the CI accordingly. In the above example, our CI would be 1-.05/6 = .99167, i.e., a 99.167 CI (or round up to a 99.2 CI to be even more conservative or round up to a 99% CI to account for the too conservative nature of the Bonferroni correction when measure correlate).
+
 # Suggested correction method
 
 Of the described correction procedures, the Bonferroni is the most conservative, FDR the least, Holm falling somewhere in between, and for matrix spectral decomposition, it depends on how highly the variables intercorrelate. So which one to choose? 
