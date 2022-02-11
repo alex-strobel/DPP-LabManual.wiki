@@ -3,7 +3,11 @@ Faculty of Psychology, TU Dresden
 
 # Introduction
 
-At AG.DPP, it is mandatory that you perform power calculations (or at least elaborate on power considerations) in any study that leaves the lab. Ideally, we use such analyses to determine sample size *a priori*. Sometimes, however, we have to rely on convenience samples and can calculate power only *post hoc*. Both approaches are appropriate, but must be named as such. In the former case, we would state in our manuscript:
+At AG.DPP, it is mandatory that you perform power calculations (or at least elaborate on power considerations) in any study that leaves the lab. If you feel insecure on this issue, please consult the following presentation:
+
+- [Power Analyses](https://github.com/alex-strobel/DPP-LabManual/blob/main/Manuals/Workflow_research_projects/Ressources/PowerAnalyses/DPP_LM_PowerAnalyses.pdf)
+
+Ideally, we use power analyses to determine sample size *a priori*. Sometimes, however, we have to rely on convenience samples and can calculate power only *post hoc*. Both approaches are appropriate, but must be named as such. In the former case, we would state in our manuscript:
 
 > Sample size was determined *a priori* based on a meta-analytically derived effect size for the effect of interest of *r* = .28. With a power of 1-&beta; = .80 and an &alpha; = .05 (two-tailed), the required sample size was *N* = 97 as determined using the R package [`pwr`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr).
 
@@ -20,6 +24,18 @@ If you have no idea what effect size to expect, Cohen‘s classification most li
 # Software to use for power analysis
 
 The software used for power analysis makes no difference. Yet, [G\*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower) is more powerful than other software such as jamovi or the [R package `pwr`](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-pwr) under R. If there is no power analysis software for your specific effect size, run simulations.
+
+# Simple (and not so simple) power analysis
+
+In the basic case, you want to determine the sample size needed to detect a small to medium effect (which is most likely the size an effect in our field will have) *a priori* given a desired level of power (usually 1-&beta; = .80) and significance level (usually &alpha; = .05. Or you want to determine the power you had to detect the effect observed in a convenience sample given the sample size and the effect size (and a given &alpha;-level). Let us assume your effect size is a correlation, and you have no idea of its size in the population, Then, it is wise to assume a correlation of *r* = .20 and calculate the sample size needed to detect this effect using G\*power or the `pwr`package, in the latter case like this:
+
+```
+ceiling(pwr::pwr.r.test(r = .20, power = .80, sig.level = .05)$n)
+```
+
+The rounding via `ceiling` is necessary because if the output tells you that you need an *N* = 181.25 to detect this effect, having only *N* = 181 participants would give you a power somewhat below .80. Therefore, we strive for at least *N* = 182 (and ideally oversample by 10% to account for dropouts and outliers, although it is another question [how to treat outliers](https://github.com/alex-strobel/DPP-LabManual/wiki/Outliers)). 
+
+    
 
 # Power analysis for special analysis types
 
@@ -81,9 +97,6 @@ The third approach involves Monte Carlo simulations, which sounds too fancy for 
 
 # Concluding remark
 
-For details on power analysis, see the following presentation:
-
-- [Power Analyses](https://github.com/alex-strobel/DPP-LabManual/blob/main/Manuals/Workflow_research_projects/Ressources/PowerAnalyses/DPP_LM_PowerAnalyses.pdf)
 
 ---
 
