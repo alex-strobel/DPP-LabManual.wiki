@@ -85,5 +85,16 @@ For details on power analysis, see the following presentation:
 
 - [Power Analyses](https://github.com/alex-strobel/DPP-LabManual/blob/main/Manuals/Workflow_research_projects/Ressources/PowerAnalyses/DPP_LM_PowerAnalyses.pdf)
 
+---
+
+# References
+
+MacCallum, R. C., Browne, M. W., & Sugawara, H. M. (1996). Power analysis and determination of sample size for covariance structure modeling. *Psychological Methods, 1*(2), 130–149. https://doi.org/10.1037/1082-989X.1.2.130
+
+Moshagen, M., & Erdfelder, E. (2016). A new strategy for testing structural equation models. *Structural Equation Modeling: A Multidisciplinary Journal, 23*(1), 54–60. https://doi.org/10.1080/10705511.2014.950896
+
+Muthén, L. K. & Muthén, B. O. (2002) How to Use a Monte Carlo study to decide on sample size and determine power. *Structural Equation Modeling: A Multidisciplinary Journal, 9*(4), 599-620, https://doi.org/10.1207/S15328007SEM0904_8
+
+Satorra, A., & Saris, W. E. (1985). Power of the likelihood ratio test in covariance structure analysis. *Psychometrika, 50*(1), 83–90. https://doi.org/10.1007/BF02294150
 
    
