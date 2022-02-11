@@ -2,4 +2,6 @@ IGOR is the "Interest Group of Open and Reproducible Science" of the DGPs Divisi
 
 More information can be found here: https://www.dgps.de/fachgruppen/fgbi/aktivitaeten-der-fachgruppe/igor/ 
 
+Goals of IGOR: https://www.dgps.de/fileadmin/user_upload/Fachgruppen/Biologische_Psychologie_und_Neuropsychologie/PDF/IGOR_Gruendungsversion_21012020.pdf
+
 Twitter: https://twitter.com/igor_dgps
