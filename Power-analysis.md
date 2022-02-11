@@ -33,7 +33,9 @@ In the basic case, you want to determine the sample size needed to detect a smal
 ceiling(pwr::pwr.r.test(r = .20, power = .80, sig.level = .05)$n)
 ```
 
-The rounding via `ceiling` is necessary because if the output tells you that you need an *N* = 181.25 to detect this effect, having only *N* = 181 participants would give you a power somewhat below .80. Therefore, we strive for at least *N* = 182 (and ideally oversample by 10% to account for dropouts and outliers, although it is another question [how to treat outliers](https://github.com/alex-strobel/DPP-LabManual/wiki/Outliers)). 
+The rounding via `ceiling` is necessary because if the output tells you that you need an *N* = 181.25 to detect this effect, having only *N* = 181 participants would give you a power somewhat below .80. Therefore, we strive for at least *N* = 182, and ideally oversample by 10% to account for technical dropouts, missing values, and outliers (although it is another question [how to treat outliers](https://github.com/alex-strobel/DPP-LabManual/wiki/Outliers)). So, in this case, we would aim at an *N* ≥ 200.
+
+Or, having had only a limited time window to collect data for a 3 hours experimental study involving EEG or having run an online study, you may have managed to recruit *N* = 156 participants in the former or *N* = 567 participants in the latter case. In these cases, you would determine either the effect size you were able to detect with this sample size and a given level of &alpha; and 1-&beta or the achieved power given the observed effect size, your sample size and a given level of &alpha; 
 
     
 
