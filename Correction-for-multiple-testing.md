@@ -50,7 +50,7 @@ The `p.adjust` function of the base R *stats* package provides you with a number
 
 ## Correction for multiple testing if using confidence intervals
 
-More and more journals discourage the use of *p*-values and request the reporting of confidence intervals (CI), usually the 95% CI. If we need to correct for multiple testing, the only way to to so is to adjust the CI accordingly. In the above example, our CI would be 1-.05/6 = .99167, i.e., a 99.167 CI (or round up to a 99.2 CI to be even more conservative or round up to a 99% CI to account for the too conservative nature of the Bonferroni correction when measure correlate).
+More and more journals discourage the use of *p*-values and request the reporting of confidence intervals (CI), usually the 95% CI. If we need to correct for multiple testing, the only way to to so is to adjust the CI accordingly. In the above example, our CI would be 1-.05/6 = .99167, i.e., a 99.167 CI (or round up to a 99.2 CI to be even more conservative or round down to a 99% CI to account for the too conservative nature of the Bonferroni correction when measure correlate).
 
 # Suggested correction method
 
