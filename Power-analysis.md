@@ -49,7 +49,7 @@ In the former case, you would write in the *Methods* part of your manuscript:
 
 > Given our sample size of *N* = 112, we had a power of 1-&beta; = .80 to detect correlations of *r* ≥ .26 at an &alpha; = .05 (two-tailed).
 
-In the latter case, you  would state in the *Discussion" part of your manuscript (in the *Limitations* section):
+In the latter case, you  would state in the *Discussion* part of your manuscript (in the *Limitations* section):
 
 > Yet, given our sample size of *N* = 112, we only achieved a power of 1-&beta; = .69 for the observed effect size of *r* = .23 at &alpha; = .05 (two-tailed). 
 
