@@ -69,7 +69,7 @@ Yet, often, your analysis type isn't as simple as a correlation or a *t*-test. Y
 
 # Power analysis for special analysis types
 
-As said, if there are no established routines for power analysis of your desired analysis routine, simulations may be the way to go. Yet, before we go at great lengths to program such simulations, we should always refer to the literature whether meanwhile there are published and perhaps even approved (by means of having been cites a lot) routines for the analysis type we want to apply. Such analysis routines include:
+As said, if there are no established routines for power analysis of your desired analysis routine, simulations may be the way to go. Yet, before we go at great lengths to program such simulations, we should always refer to the literature whether meanwhile there are published and perhaps even approved (i.e., frequently cited) routines for the analysis type we want to apply. Such analysis routines include:
 
 1. mediation analysis
 2. structural equation modeling
@@ -88,7 +88,6 @@ There seem to be three commonly accepted approaches to run a power analysis for 
 1. Satorra and Saris (1985)
 2. MacCallum, Browne and Sugawara (1996)
 3. Muthén and Muthén (2002)
-
 
 ### Satorra and Saris (1985) 
 This approach is suitable for situations in which you are interested in a specific parameter. You compare two models: one with a parameter of interest (e.g., a regression weight) set free (the alternative model) vs. one with the respective parameter fixed to zero (the null model). Using, e.g., the function [`semTools::SSpower`](https://www.rdocumentation.org/packages/semTools/versions/0.5-5/topics/SSpower), you provide two models in `lavaan` syntax: the `powerModel` is the null model with the parameter of interest fixed to zero (or any other reasonable value) and the `popModel` with this parameter set free. I must admit that I do not really understand this method/function, so I will not go into further detail for now and will come to the suggested method for power calculation for SEM.  
@@ -127,6 +126,7 @@ The third approach involves Monte Carlo simulations, which sounds too fancy for 
 
 # Concluding remark
 
+...
 
 ---
 
