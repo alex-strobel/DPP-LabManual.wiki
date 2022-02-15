@@ -1,3 +1,10 @@
+[Alexander Strobel](alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2021-11-30
+
+---
+
 # Introduction
 
 When it comes to writing a scientific article, there is always the issue of authorship credit. Who contributed what to a research project and does this contribution justify authorship? There seems to be a general agreement across scientific institutions that authorship should be based on 
