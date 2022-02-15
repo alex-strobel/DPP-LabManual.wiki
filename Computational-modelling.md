@@ -1,4 +1,10 @@
-<!-- Author: Alex Strobel -->
+[Alexander Strobel](alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2021-12-29
+
+---
+
 
 Computational modelling is *the* hot thing to go for these days. Thing is: it's difficult! Not only difficult to perform, but also difficult to understand, especially if your are a psychologist. So here are some insights into this issue I came across as well as a clarification of terms.
 
