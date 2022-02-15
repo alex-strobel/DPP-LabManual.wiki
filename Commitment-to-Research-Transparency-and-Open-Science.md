@@ -1,3 +1,8 @@
+[Anne Gärtner](mailto:anne_gaertner@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+---
+
 The "Commitment to Research Transparency and Open Science" is a voluntary commitment about how we will conduct our research. It was initially developed by Felix Schönbrodt, Markus Maier, Moritz Heene, and Michael Zehetleitner at the Ludwig-Maximilians-University Munich. As signatories, we warrant to follow these guidelines from the day of signature on. 
 
 - Sign the Commitment here: http://www.researchtransparency.org/sign-the-commitment/
