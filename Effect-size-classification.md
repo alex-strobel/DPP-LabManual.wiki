@@ -1,3 +1,10 @@
+[Alexander Strobel](alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2022-01-28
+
+---
+
 At AG.DPP, the effect sizes of interest are most often correlations *r*, sometimes also explained variance (partial) &eta;<sup>2</sup>, and even less often Cohen's *d*. To classify effect sizes, researchers often refer to Cohen's guidelines given in Cohen (1988). This has been criticised in recent years, and efforts have been made to provide empirically informed classification schemes, mainly based on the percentiles of correlations (and in some instances also Cohen's *d*) that can be found in meta-analyses in subdisciplines of psychology. Table 1 provides a (non-exhaustive) list of such studies. 
 
 **Table 1.** Classification of correlations according to different sources
