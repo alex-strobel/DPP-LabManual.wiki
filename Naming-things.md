@@ -1,3 +1,11 @@
+[Alexander Strobel](alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2022-01-26
+
+---
+
+
 # Introduction
 
 Properly naming things is sometimes essential. This is most important for scientific terms, where we often encounter the so-called [jingle-jangle fallacies](https://en.wikipedia.org/wiki/Jingle-jangle_fallacies), but is also an issue when it comes to institutions or files, to mention only two of the most dissimilar things to name. Here, it is exemplarily outlined how we at AG.DPP at TU Dresden name things.
