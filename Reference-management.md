@@ -8,7 +8,7 @@
 
 Zotero is a free, open-source reference manager and can be downloaded from the [Zotero Website](https://www.zotero.org/). You can easily import entries with the browser add-on, and it is a good reference manager for beginners as it works especially well with Microsoft Word via an add-on.
 Zotero allows you to easily access the citation style settings, as well as the appearance of single citations within the text.
-However, every time you re-open the document, it will ask you whether every single changes is _really_ the way you want it, which is slightly annoying. There are also quite a lot of processes going on behind the scenes, so Zotero is slow, and it is not possible to access the citation key of an entry (so Zotero is not suitable for R Markdown) or to permanently change the capitalization of the reference list, because re-openig the document will reset the reference list, but not the in-text citations (which you are asked about in detail).
+However, every time you re-open the document, it will ask you whether every single changes is _really_ the way you want it, which is slightly annoying. There are also quite a lot of processes going on behind the scenes, so Zotero is slow, and it is not possible to access the citation key of an entry (so Zotero is not suitable for R Markdown) or to permanently change the capitalization of the reference list, because re-opening the document will reset the reference list, but not the in-text citations (which you are asked about in detail).
 But don't worry, you can easily export you Zotero library into JabRef!
 
 ## JabRef
