@@ -1,3 +1,11 @@
+[Alexander Strobel](alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2021-11-17
+
+---
+
+
 R Markdown is a simple and easy to learn formatting syntax for authoring HTML, PDF, and MS Word documents. 
 R Markdown allows to create updatable and reproducible reports because one analyzes data and reports the results in one instance and in a dynamic manner. 
 
