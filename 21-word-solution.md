@@ -1,3 +1,10 @@
+[Alexander Strobel](alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2022-01-15
+
+---
+
 The 21-word solution has been proposed by [Simmons et al. (2012)](http://dx.doi.org/10.2139/ssrn.2160588). It reads:
 
 > We report how we determined our sample size, all data exclusions (if any), all manipulations, and all measures in the study (cf. Simmons et al., 2012).
