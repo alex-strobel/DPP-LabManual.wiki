@@ -1,6 +1,10 @@
 [Alexander Strobel](mailto:alexander.strobel@tu-dresden.de)<br>
 Faculty of Psychology, TU Dresden
 
+2022-02-14
+
+---
+
 # Introduction
 
 At AG.DPP, it is mandatory that you perform power calculations (or at least elaborate on power considerations) in any study that leaves the lab. If you feel insecure on this issue, please consult the following presentation:
