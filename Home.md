@@ -8,10 +8,12 @@ And if it is a recipe, we better copy it to our Discord channel (and do not forg
 
 ---
 
-Please also attribute your Wiki entry to you (because often enough, some entry will reflect only one's understanding of an issue at the time the very was written) by inserting at the beginning of an entry, e.g.,
+Please also attribute your Wiki entry to you (because often enough, some entry will reflect only one's understanding of an issue at the time it was written) by inserting at the beginning of an entry, e.g.,
 
 [Alexander Strobel](mailto:alexander.strobel@tu-dresden.de)<br>
 Faculty of Psychology, TU Dresden
+
+2022-01-13
 
 And if you make a major edit to a Wiki entry, attribute yourself too by stating below the original author, e.g.:
 
@@ -19,6 +21,17 @@ Revised by:<br>
 [Josephine Zerna](josephine.zerna@tu-dresden.de)<br>
 Faculty of Psychology, TU Dresden
 
+2022-01-15
+
+Or, if you completely rewrote the Wiki entry (because the original author omitted important detail), make yourself an author too:
+
+[Alexander Strobel](mailto:alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+[Josephine Zerna](josephine.zerna@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2022-02-15 
 
  
 
