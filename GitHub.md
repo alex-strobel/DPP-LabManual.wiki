@@ -1,3 +1,11 @@
+[Alexander Strobel](alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2021-11-17
+
+---
+
+
 # Background
 
 Collaborating with others on research projects requires to have some common working environment. 
