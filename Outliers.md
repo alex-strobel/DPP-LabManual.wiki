@@ -1,3 +1,11 @@
+[Alexander Strobel](alexander.strobel@tu-dresden.de)<br>
+Faculty of Psychology, TU Dresden
+
+2022-02-09
+
+---
+
+
 # Introduction
 
 We will often have to deal with data sets that contain participants that in some measure or another exhibit values that we consider as outliers or extreme values. And here begins the confusion, as, e.g., SPSS marks values as outliers (with a circle) if they are &plusmn; 1.5 * the interquartile range (IQR) below or above the box (i.e., the 25th or the 75th quantile), while it marks (with a +) as extreme values such cases that are &plusmn; 3.0 * the IQR. Other sources <!-- add reference, see Michael Höfler's talks in the issue --> define outliers as individuals that come from a different population, while extreme values are from individuals coming from the same population as the remainder of the participants of our study. Statistically, we cannot distinguish between the former and the latter, even though the SPSS plots seem suggests that. So how to define some participant or participant's measurement as outlier/extreme value?
