@@ -84,4 +84,15 @@ Navigate to `Git/SVN`, check `Enable version control interface for RStudio proje
 On a Mac, the Git executable will most likely be located at `usr/bin/git`. 
 Under Windows, it will be located in the path you installed Git to (see [above](#Install-Git)).
 Now, when creating a new project in RStudio, you can either create one locally as a GitHub repository via `New Directory` or clone an existing repository on GitHub via `Version Control`. 
- 
+
+# Collaborating on projects with GitHub
+
+If you collaboratively work on a project/document, please create a new branch für major changes you are about to commit, e.g., when revising a manuscript. 
+Then you work your changes into the branch.
+- When revising, it is a good idea to work with many small commits. This gives the creator of the main branch a better overview of what has been changed.
+- It is really essential that you always **pull first** and then **push your commits**. This ensures that you always have the current version locally and that possible conflicts can be detected and avoided at this point. It is recommended to use GitHub Desktop (https://desktop.github.com/), which does this automatically.
+- Once you have contributed your changes, you then make a pull request to connect your branch to the main branch. After that the owner of the main branch can review, accept or reject your changes. Here, the many small commits are important, this makes it easier to do so.
+
+Additionally, it is important to make sure that you always explicitly close all files when you are done editing! There can be problems if there are some project files – such as R-scripts - open somewhere in the background. Often these are opened in RStudio or VS Code when you start a new session in the background, if they were still open when you last closed the program. Example: A has commented on file 1 and pushed the changes. The next day A works on another file 2, pushes the changes, but in the background, file 1 is still open. At the same time, B wants to incorporate the changes made by A to file 1. This leads to conflicts, because the open file 1 does not correspond to the status that B pushes to Git.
+
+...
