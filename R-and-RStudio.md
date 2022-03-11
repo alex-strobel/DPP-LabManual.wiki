@@ -3,8 +3,8 @@ That is, you can do a lot of other things than statistical computing with R.
 Yet, *if* you mainly want to do statistical computing, R will in most cases outperform MATLAB (plus, the community is nicer to newbies) because for literally every purpose you can imagine for statistical computing, there is at least one R package (there is even one for [playing a beep](https://cran.r-project.org/web/packages/beepr/index.html) which is nice for analysis routines that take some time so that meanwhile you can do something else but get notified when the analyses are done). 
 
 Also, R enables you to use [R Markdown](https://github.com/alex-strobel/DPP-LabManual/wiki/R-Markdown) for writing dynamic reports.
-It can be linked to GitHub for version control.
-And among a vast number of other possibilities that R offers, it enables you to use the `renv` package for having a common R environment for a given project so that you can easily share your data and code with others. This will greatly improve reproducibility of your results.
+It can be linked to [GitHub](https://github.com/alex-strobel/DPP-LabManual/wiki/GitHub) for version control.
+And among a vast number of other possibilities that R offers, it enables you to use the [`renv` package](https://github.com/alex-strobel/DPP-LabManual/wiki/R-package-renv) for having a common R environment for a given project so that you can easily share your data and code with others. This will greatly improve reproducibility of your results.
 
 R is best used together with RStudio as frontend that comes with a number of benefits that stand-alone R may not provide (I cannot tell because I have never used stand-alone R). 
 To install R and RStudio, go to: 
