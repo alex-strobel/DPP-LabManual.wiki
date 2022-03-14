@@ -4,4 +4,4 @@ Sometimes, the external source will be a single file as in the case of a preregi
 
 Given that you created an OSF project with multiple files containing information relevant to your manuscript, we not simply link to this OSF project (e.g., "Further information on power calculation can be found at https://osf.io/abdce/), but give a detailed reference to the file, section title and page number where the referenced information is given (e.g., "Further information on power calculation can be found at https://osf.io/abdce/, document "Sample_Description.pdf", section "Power Calculation" on p. 3)".
 
-That way, not only readers will be able to easily find all relevant information, but also our future seleves will be able to easily assess *where* (and ideally also why) we stated something in some scientific text.
+That way, not only readers will be able to easily find all relevant information, but also our future selves will be able to easily assess *where* (and ideally also why) we stated something in some scientific text.
