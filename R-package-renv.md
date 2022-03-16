@@ -14,4 +14,4 @@ Learn more about the `renv` package here:
 
 Learn how to use GitHub and the `renv` package for version control and collaboration here:
 
-- [GitHub and `renv`](https://github.com/alex-strobel/DPP-LabManual/blob/main/Research/Abministration/GitHub/GitHub_and_renv_short.md)
+- [GitHub and `renv`](https://github.com/alex-strobel/DPP-LabManual/blob/main/Research/Administration/GitHub/GitHub_and_renv_short.md)
