@@ -1,3 +1,3 @@
-OSF is short for [Open Science Framework](https://osf.io), an open platform that supports collaborative research and open science. To learn more on OSF and how to use it, please refer to the respective section of our [Research Projects Workflow](https://github.com/alex-strobel/DPP-LabManual/blob/main/Research/Administration/Workflow_research_projects/):
+OSF is short for [Open Science Framework](https://osf.io), an open platform that supports collaborative research and open science. To learn more on OSF and how to use it, please refer to the respective section of our [Research Projects Workflow](https://github.com/alex-strobel/DPP-LabManual/blob/main/Research/Administration/Workflow_research_projects/00_How_to_organize_a_research_project.md):
 
-[Open Science Framework](https://github.com/alex-strobel/DPP-LabManual/blob/main/Research/Administration/Workflow_research_projects/14_Open_data_and_code.md)
+- [Open Science Framework](https://github.com/alex-strobel/DPP-LabManual/blob/main/Research/Administration/Workflow_research_projects/14_Open_data_and_code.md)
