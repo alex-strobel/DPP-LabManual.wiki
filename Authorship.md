@@ -8,4 +8,4 @@ Addressing the [Guidelines for Safeguarding Good Research Practice](https://zeno
 
 and gave final approval to the submission of a manuscript and bear joint responsibility for the work. Details on the above mentioned regulations and authorship credit at AG.DPP can be read in this manual:
 
-- [Authorship](Research/Administration/Authorship/Authorship.md)
+- [Authorship](/Research/Administration/Authorship/Authorship.md)
