@@ -1,1 +1,1 @@
-[AsPredicted](https://aspredicted.org) is a platform for easy preregistration of scientific studies.  
+[AsPredicted](https://aspredicted.org) is a platform for easy [preregistration](https://github.com/alex-strobel/DPP-LabManual/blob/main/Research/Administration/Research-Workflow/09_Preregistration.md) of scientific studies.  
