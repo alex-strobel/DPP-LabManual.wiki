@@ -1,1 +1,1 @@
-OpARA is short for [**Op**en **A**ccess **R**epository and **A**rchive](Open Access Repository and Archive). It is a research data repository hosted at the TU Dresden. This page will soon introduce OpARA in more detail and provide some information on how to use it.
+OpARA is short for [**Op**en **A**ccess **R**epository and **A**rchive](https://tu-dresden.de/zih/forschung/projekte/opara). It is a research data repository hosted at the TU Dresden. This page will soon introduce OpARA in more detail and provide some information on how to use it.
